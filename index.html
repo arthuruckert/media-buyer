@@ -340,6 +340,39 @@
     .hero-in { opacity: 0; transform: translateY(16px); animation: heroIn 0.9s var(--ease) forwards; }
     .hero-in.d1 { animation-delay: .08s } .hero-in.d2 { animation-delay: .16s } .hero-in.d3 { animation-delay: .24s } .hero-in.d4 { animation-delay: .32s } .hero-in.d5 { animation-delay: .2s }
     @keyframes heroIn { to { opacity: 1; transform: none } }
+
+    /* ---------- AVATAR HERO ---------- */
+    header.av-hero { padding: clamp(84px, 11vh, 110px) 0 56px; overflow-x: clip; }
+    .av-stage { position: relative; z-index: 1; max-width: 1280px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 40px); min-height: min(78vh, 760px); display: grid; grid-template-columns: 1fr minmax(0, 520px) 1fr; align-items: center; }
+    .av-spot { position: absolute; left: 50%; top: 52%; width: min(900px, 120vw); height: min(900px, 120vw); transform: translate(-50%, -50%); border-radius: 50%; background: radial-gradient(circle, rgba(62,230,255,0.16) 0%, rgba(139,123,255,0.10) 35%, transparent 65%); pointer-events: none; }
+    .av-name, .av-role { position: relative; z-index: 2; font-family: var(--head); font-weight: 700; text-transform: uppercase; letter-spacing: -0.02em; line-height: 0.92; font-size: clamp(34px, 4.6vw, 66px); }
+    .av-name { grid-column: 1; grid-row: 1; justify-self: end; text-align: right; padding-right: clamp(8px, 2vw, 28px); }
+    .av-role { grid-column: 3; grid-row: 1; justify-self: start; padding-left: clamp(8px, 2vw, 28px); margin: 0; }
+    .av-name span, .av-role span { display: block; }
+    .av-role span:first-child { color: var(--cyan); }
+    .av-fig { grid-column: 2; grid-row: 1; position: relative; z-index: 1; margin: 0; align-self: end; transform-style: preserve-3d; }
+    .av-fig img { width: 100%; height: auto; filter: drop-shadow(0 40px 60px rgba(0,0,0,0.55)); -webkit-mask-image: linear-gradient(#000 82%, transparent); mask-image: linear-gradient(#000 82%, transparent); transition: transform 0.6s var(--ease); animation: avFloat 7s ease-in-out infinite; }
+    @keyframes avFloat { 0%, 100% { translate: 0 0; } 50% { translate: 0 -10px; } }
+    .av-bubble { position: absolute; z-index: 3; left: 50%; top: 2%; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-family: var(--mono); font-size: 12px; color: var(--text); background: rgba(10,12,17,0.82); border: 1px solid var(--line-2); padding: 8px 14px; border-radius: 999px; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); white-space: nowrap; transition: border-color 0.2s, transform 0.3s var(--ease); }
+    .av-bubble::after { content: ''; position: absolute; left: 50%; bottom: -6px; width: 10px; height: 10px; background: inherit; border-right: 1px solid var(--line-2); border-bottom: 1px solid var(--line-2); transform: translateX(-50%) rotate(45deg); }
+    .av-bubble i { width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px var(--green); }
+    .av-bubble:hover { border-color: var(--cyan); transform: translateX(-50%) translateY(-2px); }
+    .av-foot { text-align: center; margin-top: -10px; }
+    .av-tag { font-family: var(--head); font-size: clamp(19px, 2vw, 25px); font-weight: 600; letter-spacing: -0.02em; line-height: 1.3; max-width: 34ch; margin: 0 auto; }
+    .av-tag .hl { color: var(--cyan); }
+    .av-sub { font-family: var(--mono); font-size: 12px; color: var(--dim); margin-top: 14px; }
+    .av-foot .heroctas { justify-content: center; margin-top: 26px; }
+    @media (max-width: 860px) {
+      .av-stage { grid-template-columns: 1fr; min-height: 0; justify-items: center; }
+      .av-name, .av-role { grid-column: 1; justify-self: center; text-align: center; padding: 0; font-size: clamp(34px, 10vw, 52px); }
+      .av-name { grid-row: 1; }
+      .av-fig { grid-column: 1; grid-row: 2; width: min(380px, 86vw); margin-top: 8px; }
+      .av-role { grid-row: 3; margin-top: -24px; display: flex; gap: 0.3em; flex-wrap: wrap; justify-content: center; font-size: clamp(22px, 6.4vw, 34px); }
+      .av-role span { display: inline; }
+      .av-name { display: flex; gap: 0.25em; flex-wrap: wrap; justify-content: center; }
+      .av-foot { margin-top: 22px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .av-fig img { animation: none; } }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation-duration: 0.001s !important; animation-iteration-count: 1 !important; transition-duration: 0.001s !important; }
       .reveal, .stagger > *, .hero-in { opacity: 1; transform: none; } html { scroll-behavior: auto; }
@@ -502,54 +535,23 @@
   <div class="mm-cta"><a class="btn primary big js-contact" href="#contact">Message me <span class="arr">→</span></a></div>
 </div>
 
-<header id="top">
-  <div class="wrap">
-    <div class="hero">
-      <div>
-        <div class="kicker hero-in">~/meta-ads <span class="cur"></span> meta media buyer · paid social · creative strategy</div>
-        <h1 class="hero-in d1">I buy customers at a price that <span class="hl">makes money.</span></h1>
-        <p class="h1-sub hero-in d1">And I tell the creative team exactly what to make next.</p>
-        <p class="lead hero-in d2">I'm Arthur Rückert, Meta media buyer with a creative strategy edge. <strong>4+ years, 60+ brands, around $500K a month in Meta spend.</strong> I buy Meta for enterprise multi-location brands at Goodway Group and lead paid social and creative strategy for 4 DTC brands at SDW Group. I don't just buy media: I direct the creative from the data. Every figure on this page comes from Ads Manager and Triple Whale.</p>
-        <div class="heroctas hero-in d3">
-          <a class="btn primary js-contact" href="#contact">Message me <span class="arr">→</span></a>
-          <a class="btn ghost" href="#cases">See the data <span class="k">↓</span></a>
-          <a class="btn ghost" href="assets/Arthur-Ruckert-CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
-        </div>
-        <div class="hero-meta hero-in d4">
-          <span><b>201 ads</b> in one push · Magic Bra US</span>
-          <span><b>~120</b> creatives briefed in 10 days</span>
-          <span><b>US$8M</b> SDW Group sales · last 365 days</span>
-          <span><b>$1.6M</b> Trestique sales · last 365 days</span>
-        </div>
-      </div>
-      <div class="hero-in d5" style="position: relative;">
-        <div class="dash-float a"><b>201 ads</b> in one push · Magic Bra US</div>
-        <div class="dash-float b">cost cap <b>NZ$13 to NZ$15</b> · prospecting</div>
-        <div class="dash">
-          <div class="dash-bar"><span class="dots"><i></i><i></i><i></i></span><span class="title">trestique · triple whale · last 365 days</span><span class="live"><i></i>live</span></div>
-          <div class="dash-body">
-            <div class="dash-row">
-              <img src="assets/arthur.jpg" alt="Arthur Rückert" fetchpriority="high">
-              <div><div class="who">Arthur Rückert</div><div class="what">media buyer + creative direction · cpa-first</div></div>
-            </div>
-            <div class="kpis">
-              <div class="kpi"><div class="l">Total sales</div><div class="v" data-count="1.60" data-prefix="$" data-suffix="M" data-dec="2">$1.60M</div><div class="d">▲ +87% vs prior year</div></div>
-              <div class="kpi hl"><div class="l">Net profit</div><div class="v" data-count="608" data-prefix="$" data-suffix="K">$608K</div><div class="d">36.5% net margin</div></div>
-              <div class="kpi"><div class="l">Blended spend</div><div class="v" data-count="882" data-prefix="$" data-suffix="K">$882K</div><div class="d">▲ +115%</div></div>
-              <div class="kpi"><div class="l">Blended ROAS</div><div class="v" data-count="1.89" data-dec="2">1.89</div><div class="d">53% MER</div></div>
-            </div>
-            <div class="spark">
-              <div class="l"><span>sales · last 365 days</span><span>new customer CPA: $107.83</span></div>
-              <svg viewBox="0 0 400 64" preserveAspectRatio="none" aria-hidden="true">
-                <defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ee6ff" stop-opacity="0.35"/><stop offset="1" stop-color="#3ee6ff" stop-opacity="0"/></linearGradient></defs>
-                <path class="area" d="M0,50 L50,44 L100,46 L150,34 L200,30 L250,22 L300,26 L350,14 L400,10 L400,64 L0,64 Z"/>
-                <path class="line" d="M0,50 L50,44 L100,46 L150,34 L200,30 L250,22 L300,26 L350,14 L400,10"/>
-              </svg>
-            </div>
-            <div class="term" id="term"><span class="p">$</span> <span id="term-text"></span><span class="c"></span></div>
-          </div>
-        </div>
-      </div>
+<header id="top" class="av-hero">
+  <div class="av-stage">
+    <div class="av-spot" aria-hidden="true"></div>
+    <h1 class="av-name hero-in d1"><span>Arthur</span><span>Rückert</span></h1>
+    <p class="av-role hero-in d2"><span>Meta</span><span>Media Buyer</span></p>
+    <figure class="av-fig hero-in" id="avfig">
+      <a class="av-bubble js-contact" href="#contact"><i></i>Let's talk</a>
+      <img src="assets/avatar.webp" alt="3D avatar of Arthur Rückert" width="1000" height="1250" fetchpriority="high">
+    </figure>
+  </div>
+  <div class="wrap av-foot">
+    <p class="av-tag hero-in d3">I buy customers at a price that <span class="hl">makes money.</span> And I tell the creative team exactly what to make next.</p>
+    <p class="av-sub hero-in d3">4+ years · 60+ brands · around $500K a month in Meta spend · Goodway Group and SDW Group</p>
+    <div class="heroctas hero-in d4">
+      <a class="btn primary js-contact" href="#contact">Message me <span class="arr">→</span></a>
+      <a class="btn ghost" href="#cases">See the data <span class="k">↓</span></a>
+      <a class="btn ghost" href="assets/Arthur-Ruckert-CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
     </div>
   </div>
 </header>
@@ -1098,8 +1100,20 @@
   // typed terminal
   const lines = ['meta ads --brand magic-bra --market us --launch ct-push', 'structure: 80 ad sets · 201 ads · split by angle · 5 hooks per ad set', 'brief: ECHO-VIDEOAD004-H2 · 33 sales at NZ$34.94 cpa → 3 new hooks + AU cut'];
   const tt = $('#term-text');
-  if (reduce) tt.textContent = lines[2];
+  if (!tt) {}
+  else if (reduce) tt.textContent = lines[2];
   else { let li = 0, ci = 0; const type = () => { const l = lines[li]; tt.textContent = l.slice(0, ci++); if (ci <= l.length) setTimeout(type, 28); else setTimeout(() => { li = (li + 1) % lines.length; ci = 0; type(); }, 2600); }; setTimeout(type, 900); }
+
+
+  // avatar follows the cursor a little
+  const avf = $('#avfig');
+  if (avf && !reduce && matchMedia('(pointer: fine)').matches) {
+    const img = avf.querySelector('img');
+    addEventListener('pointermove', e => {
+      const x = e.clientX / innerWidth - 0.5, y = e.clientY / innerHeight - 0.5;
+      img.style.transform = `perspective(900px) rotateY(${x * 10}deg) rotateX(${-y * 6}deg)`;
+    }, { passive: true });
+  }
 
   // reveal
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.1, rootMargin: '0px 0px -6% 0px' });
