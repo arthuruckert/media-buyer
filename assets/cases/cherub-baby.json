@@ -1,0 +1,109 @@
+{
+  "slug": "cherub-baby",
+  "index": 5,
+  "anchor": "cherubbaby",
+  "brand": "Cherub Baby",
+  "logo": {
+    "src": "assets/cb_logo.jpg",
+    "w": 150,
+    "h": 150,
+    "plate": "white",
+    "alt": "Cherub Baby"
+  },
+  "file": "cherub-baby / meta / shopify",
+  "tagline": "acquisition per sku · single retargeting layer",
+  "tags": [
+    "baby products",
+    "multi-sku",
+    "Australia"
+  ],
+  "facts": {
+    "role": "",
+    "period": "Jun 20 to Jul 20, 2026",
+    "markets": "Australia"
+  },
+  "headline_html": "<em>784 orders a month</em> at AUD $94 per order.<br>AUD $85K gross, 4.79x on retargeting.",
+  "lede": "Australian multi-SKU baby brand: SmartFlask, Food Pouches, FreshFeeder, Breast Milk Storage, Thermometer.",
+  "body": [
+    "Australian multi-SKU baby brand: SmartFlask, Food Pouches, FreshFeeder, Breast Milk Storage, Thermometer. Campaigns were mixing cold traffic with remarketing and cost per order was unstable per SKU. I split acquisition per product line with dedicated creatives and consolidated retargeting into a single layer capturing the entire warm base. Jun 20 to Jul 20, 2026: AUD $84.8K gross sales across 784 orders."
+  ],
+  "metrics": [
+    {
+      "label": "Orders · 30d",
+      "value": "784"
+    },
+    {
+      "label": "Gross sales / month",
+      "value": "AUD $85K"
+    },
+    {
+      "label": "Average per order",
+      "value": "AUD $94"
+    },
+    {
+      "label": "Best ROAS · retargeting, Apr 4 to May 3",
+      "value": "4.79x"
+    }
+  ],
+  "cover": {
+    "src": "assets/cb-shopify-products.jpg",
+    "w": 1600,
+    "h": 900,
+    "alt": "Cherub Baby products",
+    "tag": "multi-sku split",
+    "thumb": "assets/cases/thumbs/cb-shopify-products.webp"
+  },
+  "sources_line": "Shopify Analytics · Meta Ads Manager: AUD $84.8K gross · 784 orders · 14.3% returning customers",
+  "items": [
+    {
+      "src": "assets/cases/thumbs/cb-shopify-jul.webp",
+      "full": "assets/cb-shopify-jul.jpg",
+      "w": 2000,
+      "h": 1299,
+      "alt": "Cherub Baby Shopify analytics, Jun 20 to Jul 20, 2026: AUD $84.8K gross sales, 784 orders, AUD $94.08 average order value",
+      "store": "",
+      "source": "shopify",
+      "period": "Jun 20 to Jul 20, 2026",
+      "attribution": "",
+      "caption": "",
+      "wide": true
+    },
+    {
+      "src": "assets/cases/thumbs/cb-shopify-analytics.webp",
+      "full": "assets/cb-shopify-analytics.jpg",
+      "w": 1600,
+      "h": 900,
+      "alt": "Cherub Baby Shopify analytics, Apr 1 to May 4, 2026: AUD $60.6K gross sales, 568 orders",
+      "store": "",
+      "source": "shopify",
+      "period": "Apr 1 to May 4, 2026",
+      "attribution": "",
+      "caption": "",
+      "wide": true
+    },
+    {
+      "src": "assets/cases/thumbs/cb-meta-30d.webp",
+      "full": "assets/cb-meta-30d.jpg",
+      "w": 1600,
+      "h": 900,
+      "alt": "Cherub Baby Meta campaigns, Apr 4 to May 3, 2026: retargeting at 4.79 ROAS, SmartFlask prospecting at 3.32 ROAS",
+      "store": "",
+      "source": "meta",
+      "period": "Apr 4 to May 3, 2026",
+      "attribution": "",
+      "caption": ""
+    },
+    {
+      "src": "assets/cases/thumbs/cb-meta-month.webp",
+      "full": "assets/cb-meta-month.jpg",
+      "w": 1600,
+      "h": 900,
+      "alt": "Cherub Baby Meta campaigns, May 1 to 4, 2026: SmartFlask prospecting at 3.77 ROAS, retargeting at 3.05 ROAS",
+      "store": "",
+      "source": "meta",
+      "period": "May 1 to 4, 2026",
+      "attribution": "",
+      "caption": ""
+    }
+  ]
+}

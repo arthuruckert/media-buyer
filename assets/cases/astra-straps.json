@@ -1,0 +1,1065 @@
+{
+  "slug": "astra-straps",
+  "index": 6,
+  "anchor": "astrastraps",
+  "brand": "Astra Straps & Astra Cases",
+  "logo": {
+    "src": "assets/logos/astra-straps-logo.webp",
+    "w": 360,
+    "h": 337,
+    "plate": "tall",
+    "alt": "Astra Straps"
+  },
+  "file": "astra-straps + astra-cases / meta + google / cost-caps",
+  "tagline": "SDW Group · Meta + Google · cost-cap system · three stores, three currencies · ongoing",
+  "tags": [
+    "watch bands · phone cases",
+    "e-commerce",
+    "Meta + Google Ads",
+    "US / AU / UK / NZ"
+  ],
+  "facts": {
+    "role": "SDW Group: Meta Media Buyer, then Paid Social & Creative Strategist, now Paid Social & Creative Strategy Lead",
+    "period": "Aug 2025 to present",
+    "markets": "US / AU / UK / NZ"
+  },
+  "headline_html": "<em>US$20.01 Meta CPA in the US.</em><br>Meta ROAS 2026 to date: 2.17 US, 2.44 AU, 3.11 UK (Triple Whale).",
+  "lede": "Premium smart watch bands with $30 to $50 orders: no room for a high CPA.",
+  "body": [
+    "Premium smart watch bands with $30 to $50 orders: no room for a high CPA. Astra Straps sells through three Shopify stores (US, AU, UK), and since August 2025 I have run Meta and Google Ads for all three at SDW Group. Meta runs on cost caps instead of budget scaling, with one cap for broad prospecting and a higher one for catalog remarketing.",
+    "Meta, 2026 to date (Triple Whale): a US$20.01 CPA in the US, A$26.67 in AU and £9.81 in the UK. In the last 30 days, with Black Friday and Cyber Monday inside, ROAS was 2.40, 3.97 and 2.99.",
+    "Google Ads, 2026 to date: US$780.3K at 1.80 Google-reported ROAS in the US, A$285.7K at 1.78 in AU and £118.7K at 1.90 in the UK.",
+    "Store totals, all channels, 2026 to date: US$1.97M in sales in the US, A$634K in AU and £304.5K in the UK. Each store stays in its own currency.",
+    "Every creative starts in a test campaign and moves to its own scaling campaign once it sells under the CPA ceiling. I brief a 4-person team in ClickUp, about 120 creatives in ten days, one angle per creative, built from that week's winners. One ad pack, briefed after on-wrist statics beat talking-head UGC, brought 163 purchases. On the sister brand Astra Cases, the remarketing catalog cut US CPA from NZ$87 to NZ$17."
+  ],
+  "metrics": [
+    {
+      "label": "Meta ROAS",
+      "value": "2.17 / 2.44 / 3.11",
+      "sub": "US / AU / UK · 2026 to date · Triple Whale TA + PV"
+    },
+    {
+      "label": "Meta purchases, US",
+      "value": "7,436",
+      "sub": "2026 to date · Triple Whale TA + PV"
+    },
+    {
+      "label": "Meta spend, US",
+      "value": "US$148.8K",
+      "sub": "2026 to date · Triple Whale"
+    },
+    {
+      "label": "Meta CPA, US",
+      "value": "US$20.01",
+      "sub": "2026 to date · Triple Whale TA + PV"
+    },
+    {
+      "label": "Total sales, US",
+      "value": "US$1.97M",
+      "sub": "2026 to date · all channels · Triple Whale"
+    },
+    {
+      "label": "Total sales, AU / UK",
+      "value": "A$634K / £304.5K",
+      "sub": "2026 to date · all channels · Triple Whale"
+    }
+  ],
+  "cover": {
+    "src": "assets/astra-cover.webp",
+    "w": 1600,
+    "h": 800,
+    "alt": "Astra Straps gunmetal steel case and three-link band on an Apple Watch",
+    "tag": "cost-cap system",
+    "thumb": "assets/cases/thumbs/astra-cover.webp"
+  },
+  "sources_line": "Triple Whale, Meta Ads Manager and Motion. Ads Manager and Motion amounts are in NZ$, the ad-account currency. Each store keeps its own currency.",
+  "items": [
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-us-summary-esse-ano-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-us-summary-esse-ano-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale Summary dashboard for the Astra Straps USA Shopify store, This Year preset (dates not printed), blended across all channels: Total Sales US$1,967,068 and Blended Spend US$939,949. All other metric values are blurred.",
+      "store": "Astra Straps US",
+      "source": "triple-whale",
+      "period": "This Year preset, dates not printed; 2026 taken from the matching Meta Ads Manager capture (This Year)",
+      "attribution": "Blended, all channels",
+      "caption": "US store totals, blended across all channels, 2026 to date: US$1,967,068 total sales on US$939,949 blended spend. Other metrics blurred. Triple Whale Summary.",
+      "short": "US store, 2026 to date: US$1,967,068 sales on US$939,949 blended spend."
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-au-summary-esse-ano-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-au-summary-esse-ano-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale Summary dashboard for the Astra Straps AUS Shopify store, This Year preset (dates not printed), blended across all channels: Total Sales A$634,022, Order Revenue A$647,373 and Blended Spend A$331,408. All other metric values are blurred.",
+      "store": "Astra Straps AU",
+      "source": "triple-whale",
+      "period": "This Year preset, dates not printed; 2026 taken from the matching Meta Ads Manager capture (This Year)",
+      "attribution": "Blended, all channels",
+      "caption": "AU store totals, blended across all channels, 2026 to date: A$634,022 total sales on A$331,408 blended spend. Other metrics blurred. Triple Whale Summary.",
+      "short": "AU store, 2026 to date: A$634,022 sales on A$331,408 blended spend."
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-uk-summary-esse-ano-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-uk-summary-esse-ano-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale Summary dashboard for the Astra Straps UK Shopify store, This Year preset (dates not printed), blended across all channels: Total Sales £304,487, Order Revenue £318,644 and Blended Spend £126,585. All other metric values are blurred.",
+      "store": "Astra Straps UK",
+      "source": "triple-whale",
+      "period": "This Year preset, dates not printed; 2026 taken from the matching Meta Ads Manager capture (This Year)",
+      "attribution": "Blended, all channels",
+      "caption": "UK store totals, blended across all channels, 2026 to date: £304,487 total sales on £126,585 blended spend. Other metrics blurred. Triple Whale Summary.",
+      "short": "UK store, 2026 to date: £304,487 sales on £126,585 blended spend."
+    },
+    {
+      "src": "assets/cases/thumbs/cases/astra/triplewhale-astra-straps-us-meta-esse-ano-2k.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-us-meta-esse-ano-2k.webp",
+      "alt": "Triple Whale Attribution, Meta row, Astra Straps US, 2026 to date: US$148,810.03 spend, 7,436 purchases, 2.17 ROAS (Meta-reported 2.11), US$20.01 CPA.",
+      "store": "Astra Straps US",
+      "source": "triple-whale",
+      "period": "This Year preset, dates not printed; 2026 taken from the matching Meta Ads Manager capture (This Year)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "Meta, US store, 2026 to date: US$148,810.03 spend, 7,436 purchases, 2.17 ROAS (Meta-reported 2.11), US$20.01 CPA. Triple Whale Attribution, TA + PV. Excerpt of the channel table: column heads and the Meta row.",
+      "short": "US, 2026 to date: 7,436 purchases, 2.17 ROAS, US$20.01 CPA.",
+      "w": 914,
+      "h": 214
+    },
+    {
+      "src": "assets/cases/thumbs/cases/astra/triplewhale-astra-straps-au-meta-esse-ano-2k.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-au-meta-esse-ano-2k.webp",
+      "alt": "Triple Whale Attribution, Meta row, Astra Straps AU, 2026 to date: A$42,359.88 spend, 1,588 purchases, 2.44 ROAS (Meta-reported 2.29), A$26.67 CPA.",
+      "store": "Astra Straps AU",
+      "source": "triple-whale",
+      "period": "This Year preset, dates not printed; 2026 taken from the matching Meta Ads Manager capture (This Year)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "Meta, AU store, 2026 to date: A$42,359.88 spend, 1,588 purchases, 2.44 ROAS (Meta-reported 2.29), A$26.67 CPA. Triple Whale Attribution, TA + PV. Excerpt of the channel table: column heads and the Meta row.",
+      "short": "AU, 2026 to date: 1,588 purchases, 2.44 ROAS, A$26.67 CPA.",
+      "w": 919,
+      "h": 214
+    },
+    {
+      "src": "assets/cases/thumbs/cases/astra/triplewhale-astra-straps-uk-meta-esse-ano-2k.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-uk-meta-esse-ano-2k.webp",
+      "alt": "Triple Whale Attribution, Meta row, Astra Straps UK, 2026 to date: £7,620.94 spend, 777 purchases, 3.11 ROAS (Meta-reported 2.87), £9.81 CPA.",
+      "store": "Astra Straps UK",
+      "source": "triple-whale",
+      "period": "This Year preset, dates not printed; 2026 taken from the matching Meta Ads Manager capture (This Year)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "Meta, UK store, 2026 to date: £7,620.94 spend, 777 purchases, 3.11 ROAS (Meta-reported 2.87), £9.81 CPA. Triple Whale Attribution, TA + PV. Excerpt of the channel table: column heads and the Meta row.",
+      "short": "UK, 2026 to date: 777 purchases, 3.11 ROAS, £9.81 CPA.",
+      "w": 900,
+      "h": 214
+    },
+    {
+      "src": "assets/cases/thumbs/cases/astra/triplewhale-astra-straps-us-meta-ultimos-30-dias-2k.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-us-meta-ultimos-30-dias-2k.webp",
+      "alt": "Triple Whale Attribution, Meta row, Astra Straps US, last 30 days: US$16,995.14 spend, 927 purchases, 2.40 ROAS (Meta-reported 2.32), US$18.33 CPA.",
+      "store": "Astra Straps US",
+      "source": "triple-whale",
+      "period": "Last 30 Days preset, dates not printed; Nov 18 to Dec 17 taken from the matching Triple Whale Google Ads capture (Last 30 Days), 2026 from the matching Meta Ads Manager capture (Last 30 Days)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "Meta, US store, last 30 days: US$16,995.14 spend, 927 purchases, 2.40 ROAS (Meta-reported 2.32), US$18.33 CPA. Triple Whale Attribution, TA + PV. Excerpt of the channel table: column heads and the Meta row.",
+      "short": "US, last 30 days: 927 purchases, 2.40 ROAS, US$18.33 CPA.",
+      "w": 894,
+      "h": 214
+    },
+    {
+      "src": "assets/cases/thumbs/cases/astra/triplewhale-astra-straps-au-meta-ultimos-30-dias-2k.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-au-meta-ultimos-30-dias-2k.webp",
+      "alt": "Triple Whale Attribution, Meta row, Astra Straps AU, last 30 days: A$4,984.96 spend, 303 purchases, 3.97 ROAS (Meta-reported 3.95), A$16.45 CPA.",
+      "store": "Astra Straps AU",
+      "source": "triple-whale",
+      "period": "Last 30 Days preset, Nov 18 to Dec 17 as printed; 2026 taken from the matching Meta Ads Manager capture (Last 30 Days)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "Meta, AU store, last 30 days: A$4,984.96 spend, 303 purchases, 3.97 ROAS (Meta-reported 3.95), A$16.45 CPA. Triple Whale Attribution, TA + PV. Excerpt of the channel table: column heads and the Meta row.",
+      "short": "AU, last 30 days: 303 purchases, 3.97 ROAS, A$16.45 CPA.",
+      "w": 904,
+      "h": 214
+    },
+    {
+      "src": "assets/cases/thumbs/cases/astra/triplewhale-astra-straps-uk-meta-ultimos-30-dias-2k.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-uk-meta-ultimos-30-dias-2k.webp",
+      "alt": "Triple Whale Attribution, Meta row, Astra Straps UK, last 30 days: £1,152.04 spend, 107 purchases, 2.99 ROAS (Meta-reported 2.80), £10.77 CPA.",
+      "store": "Astra Straps UK",
+      "source": "triple-whale",
+      "period": "Last 30 Days preset, dates not printed; Nov 18 to Dec 17, 2026 taken from the matching Triple Whale Google Ads capture (Last 30 Days)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "Meta, UK store, last 30 days: £1,152.04 spend, 107 purchases, 2.99 ROAS (Meta-reported 2.80), £10.77 CPA. Triple Whale Attribution, TA + PV. Excerpt of the channel table: column heads and the Meta row.",
+      "short": "UK, last 30 days: 107 purchases, 2.99 ROAS, £10.77 CPA.",
+      "w": 879,
+      "h": 214
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-usa-criativo-detalhe-ultimos-30-dias-top1-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-usa-criativo-detalhe-ultimos-30-dias-top1-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale creative detail for Astra Straps USA (Meta, Last 30 Days preset): the active 'AD PACK 2' tactical-band lifestyle collage, on a cost cap, with US$3,482.16 ad spend, 175 pixel purchases, US$19.90 pixel CPA, US$7,543.18 pixel conversion value, 2.17 pixel ROAS and 4.73% CTR. Tags: Product in use, Collage, Lifestyle, Image, Casual handheld.",
+      "store": "Astra Straps US",
+      "source": "Triple Whale Creatives",
+      "period": "Last 30 Days preset, dates not printed; Nov 19 to Dec 18, 2026 taken from the matching Triple Whale Creative Analysis capture (Last 6 Months)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "AD PACK 2 lifestyle collage, on a cost cap, the top US ad by spend in the last 30 days and still active: US$3,482.16 spend, 175 pixel purchases, 2.17 pixel ROAS, US$19.90 pixel CPA. Triple Whale, TA + PV.",
+      "short": "AD PACK 2 collage, top US ad by spend: 2.17 pixel ROAS.",
+      "window": "Last 30 days",
+      "crop": {
+        "box": [
+          1000,
+          500,
+          177,
+          450
+        ],
+        "pad": "#2d2d2d"
+      }
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-aus-criativo-detalhe-ultimos-30-dias-top1-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-aus-criativo-detalhe-ultimos-30-dias-top1-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale creative detail for Astra Straps AUS (Meta, Last 30 Days preset). It shows the active Advantage+ catalog ad 'CATALOG ALL PRODUCTS | NOV 15': A$1,207.93 ad spend, 107 pixel purchases, A$11.29 pixel CPA, A$6,869.24 pixel conversion value, 5.69 pixel ROAS and 2.15% CTR. The ad has no creative tags because it is a catalog ad. The ad table is dimmed behind the panel.",
+      "store": "Astra Straps AU",
+      "source": "Triple Whale Creatives",
+      "period": "Last 30 Days preset, dates not printed; Nov 19 to Dec 18, 2026 taken from the matching Triple Whale Creative Analysis capture (Last 6 Months)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "CATALOG ALL PRODUCTS | NOV 15, the top AU ad by spend in the last 30 days (Advantage+ catalog, active): A$1,207.93 spend, 107 pixel purchases, 5.69 pixel ROAS, A$11.29 pixel CPA. Triple Whale, TA + PV.",
+      "short": "Catalog ad, top AU ad by spend: 5.69 pixel ROAS.",
+      "window": "Last 30 days",
+      "crop": {
+        "box": [
+          1000,
+          500,
+          177,
+          450
+        ],
+        "pad": "#2d2d2d"
+      }
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-uk-criativo-detalhe-ultimos-30-dias-top1-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-uk-criativo-detalhe-ultimos-30-dias-top1.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale creative detail for Astra Straps UK (Meta, Last 30 Days preset, TA + Platform Views): the active retargeting catalog ad 'all collection' in a warm-audience ad set, with £356.47 ad spend, 29 pixel purchases, £12.29 pixel CPA, £955.72 pixel conversion value, 2.68 pixel ROAS and 2.96% CTR.",
+      "store": "Astra Straps UK",
+      "source": "Triple Whale Creatives",
+      "period": "Last 30 Days preset, dates not printed; Nov 19 to Dec 18, 2026 taken from the matching Triple Whale Creative Analysis capture (Last 6 Months)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "'all collection', the UK warm-audience catalog ad, last 30 days: £356.47 spend, 29 pixel purchases, 2.68 pixel ROAS, £12.29 pixel CPA. The 365-day detail of the same ad is in the gallery. Triple Whale, TA + PV.",
+      "short": "'all collection', warm audience: 2.68 pixel ROAS.",
+      "window": "Last 30 days",
+      "crop": {
+        "box": [
+          1000,
+          500,
+          177,
+          450
+        ],
+        "pad": "#2d2d2d"
+      }
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-usa-criativo-detalhe-ultimo-ano-top2-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-usa-criativo-detalhe-ultimo-ano-top2-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale creative detail for Astra Straps USA (Meta, Last 365 Days preset): the '#2 AD | WINNER AD PACK 4 | IMAGE' 'Sport band retirement' static, campaign paused, with US$15,574.47 ad spend, 617 pixel purchases, US$25.24 pixel CPA, US$25,360.53 pixel conversion value, 1.63 pixel ROAS and 4.10% CTR. Tags: Bold claim, Bold text, Product showcase, Studio produced, Image, Polished studio.",
+      "store": "Astra Straps US",
+      "source": "Triple Whale Creatives",
+      "period": "Last 365 Days preset, dates not printed; Dec 19, 2025 to Dec 18, 2026 taken from the matching Triple Whale Creative Analysis capture (Last 6 Months)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "'Sport band retirement' static (#2 AD | WINNER AD PACK 4 | IMAGE), US store, last 365 days: US$15,574.47 spend, 617 pixel purchases, 1.63 pixel ROAS, US$25.24 pixel CPA, 4.10% CTR. Triple Whale, TA + PV.",
+      "short": "'Sport band retirement' static: 617 pixel purchases, 1.63 pixel ROAS.",
+      "window": "Last 365 days",
+      "crop": {
+        "box": [
+          1000,
+          500,
+          177,
+          450
+        ],
+        "pad": "#2d2d2d"
+      }
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-usa-criativos-ultimos-30-dias-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-usa-criativos-ultimos-30-dias-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale Creative Analysis for Astra Straps USA (Meta, Last 30 Days preset, TA + Platform Views). Four cards show ad spend and pixel ROAS, CV, purchases and CPA; CLASS STAINLESS shows US$1,061.93 spend, 3.41 pixel ROAS, 79 purchases and US$13.44 CPA. Below, an ad table tagged by hook, visual format, persona and offer has Meta spend, Meta and Triple Whale CV, and Meta and Triple Whale ROAS (1.80 to 3.41 in Triple Whale).",
+      "store": "Astra Straps US",
+      "source": "Triple Whale Creatives",
+      "period": "Last 30 Days preset, dates not printed; Nov 19 to Dec 18, 2026 taken from the matching Triple Whale Creative Analysis capture (Last 6 Months)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "US creatives in Triple Whale, last 30 days: seven Meta ads by spend with hook, visual, persona and offer tags. CLASS STAINLESS has the best pixel ROAS, 3.41, at US$13.44 pixel CPA on US$1,061.93. TA + PV.",
+      "short": "Seven Meta ads by spend; CLASS STAINLESS has the best pixel ROAS, 3.41.",
+      "window": "Last 30 days",
+      "crop": {
+        "box": [
+          838,
+          203,
+          550,
+          550
+        ]
+      }
+    },
+    {
+      "src": "assets/cases/astra/meta-astra-straps-us-esse-ano-7d-click-2k-1200.webp",
+      "full": "assets/cases/astra/meta-astra-straps-us-esse-ano-7d-click-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Meta Ads Manager Campaigns table for the Astra Straps USA ad account, Jan 1 to Dec 17, 2026: 21 of 235 campaigns, including Catalog + CV Advantage+, Interest + Bid Cap, BEST 7D Winners and a TESTE campaign. Results, cost per result, ROAS and value appear on each campaign's own attribution setting and on Standard 7-day click: MULTI Catalog + CV reads 2.61 ROAS against 1.19. Amounts are in NZ$, printed as $.",
+      "store": "Astra Straps US",
+      "source": "meta",
+      "period": "Jan 1 to Dec 17, 2026 (printed)",
+      "attribution": "Each campaign's own attribution setting next to Standard 7-day click",
+      "caption": "US ad account in Meta Ads Manager, Jan 1 to Dec 17, 2026: 21 of 235 campaigns, each on its own attribution setting next to Standard 7-day click (MULTI Catalog + CV: 2.61 against 1.19 ROAS). Amounts in NZ$.",
+      "short": "Jan 1 to Dec 17, 2026: 21 of 235 US campaigns, amounts in NZ$."
+    },
+    {
+      "src": "assets/cases/astra/motion-astra-straps-us-top-creatives-ultimos-365-dias-01-2k-1200.webp",
+      "full": "assets/cases/astra/motion-astra-straps-us-top-creatives-ultimos-365-dias-01-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Motion Top Creatives report for Astra Straps USA (Meta ads, Last 365 days preset, grouped by creative, ad type not Feed). Seven top creatives appear as cards with thumbnails, Motion AI tags for visual format, messaging theme and intended audience, and ROAS, spend, CPA, link CTR, purchase value and purchases in NZ$, because the Meta ad account bills in NZD. The lead 'Sport band retirement' card groups six ads: NZ$32,263.62 spend, 898 purchases, 1.99 ROAS.",
+      "store": "Astra Straps US",
+      "source": "motion",
+      "period": "Last 365 days preset (dates not printed)",
+      "attribution": "Meta-reported, filter: ad type is not Feed",
+      "caption": "US top creatives in Motion, last 365 days, with Motion AI tags. The 'Sport band retirement' group of 6 ads: NZ$32,263.62 spend, 898 purchases, 1.99 ROAS, Meta-reported (a group, not the single-ad Triple Whale figure).",
+      "short": "Motion, Meta-reported: 'Sport band retirement' group of 6 ads, 898 purchases, 1.99 ROAS.",
+      "window": "Last 365 days",
+      "crop": {
+        "box": [
+          445,
+          418,
+          560,
+          560
+        ]
+      }
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-us-summary-ultimos-30-dias-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-us-summary-ultimos-30-dias.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale Summary dashboard for the Astra Straps USA Shopify store, Last 30 Days preset (dates not printed), all countries, no comparison: Total Sales US$266,472 and Blended Spend US$114,456, each with a daily sparkline. A quarter-to-date pacing card shows US$498,464 in total sales. All other metric values are blurred.",
+      "store": "Astra Straps US",
+      "source": "triple-whale",
+      "period": "Last 30 Days preset, dates not printed; includes Black Friday and Cyber Monday, taken from the matching Triple Whale Google Ads capture (Last 30 Days)",
+      "attribution": "Blended, all channels",
+      "caption": "US store totals, blended across all channels, last 30 days: US$266,472 total sales on US$114,456 blended spend. Other metrics blurred. Triple Whale Summary.",
+      "short": "US store, all channels: US$266,472 sales on US$114,456 blended spend."
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-au-summary-ultimos-30-dias-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-au-summary-ultimos-30-dias.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale Summary dashboard for the Astra Straps AUS Shopify store, Last 30 Days preset (dates not printed), all countries, no comparison: Total Sales A$102,014, Order Revenue A$103,395 and Blended Spend A$50,642, each with a daily sparkline. A quarter-to-date pacing card shows A$192,206 in total sales. All other metric values are blurred.",
+      "store": "Astra Straps AU",
+      "source": "triple-whale",
+      "period": "Last 30 Days preset, dates not printed; includes Black Friday and Cyber Monday, taken from the matching Triple Whale Google Ads capture (Last 30 Days)",
+      "attribution": "Blended, all channels",
+      "caption": "AU store totals, blended across all channels, last 30 days: A$102,014 total sales on A$50,642 blended spend. Other metrics blurred. Triple Whale Summary.",
+      "short": "AU store, all channels: A$102,014 sales on A$50,642 blended spend."
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-uk-summary-ultimos-30-dias-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-uk-summary-ultimos-30-dias-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale Summary dashboard for the Astra Straps UK Shopify store, Last 30 Days preset (dates not printed), all countries, no comparison: Total Sales £41,809, Order Revenue £42,927 and Blended Spend £15,240, each with a daily sparkline. A quarter-to-date pacing card shows £74,103 in total sales. All other metric values are blurred.",
+      "store": "Astra Straps UK",
+      "source": "triple-whale",
+      "period": "Last 30 Days preset, dates not printed; includes Black Friday and Cyber Monday, taken from the matching Triple Whale Google Ads capture (Last 30 Days)",
+      "attribution": "Blended, all channels",
+      "caption": "UK store totals, blended across all channels, last 30 days: £41,809 total sales on £15,240 blended spend. Other metrics blurred. Triple Whale Summary.",
+      "short": "UK store, all channels: £41,809 sales on £15,240 blended spend."
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-us-meta-campaigns-ultimos-30-dias-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-us-meta-campaigns-ultimos-30-dias-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale Attribution for the Astra Straps USA store, Meta channel, Last 30 Days preset, TA + Platform Views. Page 1 of 2 (84 campaigns) lists bid type, budget, spend, Meta and Triple Whale ROAS, purchases, conversion value, CPA, AOV and new-customer metrics. MULTI | USA | PR | Catalog + CV spent US$3,408.06 at 2.23 ROAS, and MULTI | USA | PR | Catalog | Bid Cap reached 5.64 ROAS on US$623.19 (0.81 NC ROAS).",
+      "store": "Astra Straps US",
+      "source": "triple-whale",
+      "period": "Last 30 Days preset, dates not printed; Nov 18 to Dec 17 taken from the matching Triple Whale Google Ads capture (Last 30 Days), 2026 from the matching Meta Ads Manager capture (Last 30 Days)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "US Meta campaigns in Triple Whale, last 30 days (page 1 of 2, 84 campaigns): MULTI | USA | PR | Catalog + CV at US$3,408.06 spend and 2.23 ROAS; the Catalog Bid Cap campaign at 5.64 ROAS on US$623.19. TA + PV."
+    },
+    {
+      "src": "assets/cases/astra/meta-astra-straps-us-ultimos-30-dias-7d-click-2k-1200.webp",
+      "full": "assets/cases/astra/meta-astra-straps-us-ultimos-30-dias-7d-click-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Meta Ads Manager Campaigns view for the Astra Straps USA ad account, Last 30 days (Nov 18 to Dec 17, 2026), rows 1 to 200 of 235. Results, cost per result, ROAS and purchase value appear on each campaign's own attribution setting next to Standard 7-day click. Amounts are in NZ$, printed as $. MULTI | USA | PR | Catalog | Adv+ | Bid Cap | 11.15 shows 5.95 ROAS (1.33 on 7-day click); CLASSSTAINLESS | USA | PR | CV | Interest shows 3.20 (0.65).",
+      "store": "Astra Straps US",
+      "source": "meta",
+      "period": "Last 30 days, Nov 18 to Dec 17, 2026 (printed)",
+      "attribution": "Each campaign's own attribution setting next to Standard 7-day click",
+      "caption": "US ad account in Meta Ads Manager, Nov 18 to Dec 17, 2026: each campaign's own attribution setting next to Standard 7-day click, for example the MULTI catalog Bid Cap campaign at 5.95 against 1.33 ROAS. Amounts in NZ$."
+    },
+    {
+      "src": "assets/cases/astra/meta-astra-straps-au-esse-ano-7d-click-2k-1200.webp",
+      "full": "assets/cases/astra/meta-astra-straps-au-esse-ano-7d-click-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Meta Ads Manager Campaigns view for the Astra Straps Australia ad account, Jan 1 to Dec 17, 2026: 21 of 64 campaigns (catalog, interest, Advantage+ prospecting, BF retargeting), each on its own attribution setting next to Standard 7-day click. Amounts are in NZ$, printed as $; the footer shows about NZ$51,582 total spent. MULTI | AUS | PR | Catalog | Adv+ | Bid Cap | 11.15: 5.67 ROAS (2.55 on 7-day click).",
+      "store": "Astra Straps AU",
+      "source": "meta",
+      "period": "Jan 1 to Dec 17, 2026 (printed)",
+      "attribution": "Each campaign's own attribution setting next to Standard 7-day click",
+      "caption": "AU ad account in Meta Ads Manager, Jan 1 to Dec 17, 2026: 64 campaigns and about NZ$51,582 spent (last digit hidden by the Meta AI button). MULTI catalog Bid Cap at 5.67 ROAS on its own attribution setting, 2.55 on Standard 7-day click.",
+      "short": "Jan 1 to Dec 17, 2026: 64 AU campaigns, about NZ$51,582 spent."
+    },
+    {
+      "src": "assets/cases/astra/meta-astra-straps-uk-esse-ano-7d-click-2k-1200.webp",
+      "full": "assets/cases/astra/meta-astra-straps-uk-esse-ano-7d-click-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Meta Ads Manager Campaigns view for the Astra Straps UK ad account, Jan 1 to Dec 17, 2026 (44 campaigns), each on its own attribution setting next to Standard 7-day click. Amounts are in NZ$, printed as $. ASTRASTRAPS | UK | RT | CV | Custom, set to '7-day click, 1-...' (cut off), shows 264 purchases at NZ$22.28 and 3.10 ROAS on its own setting against 150 purchases and 1.80 ROAS on Standard 7-day click, on NZ$5,880.60 spent.",
+      "store": "Astra Straps UK",
+      "source": "meta",
+      "period": "Jan 1 to Dec 17, 2026 (printed)",
+      "attribution": "Each campaign's own attribution setting next to Standard 7-day click",
+      "caption": "UK ad account in Meta Ads Manager, Jan 1 to Dec 17, 2026: the ASTRASTRAPS | UK | RT | CV | Custom retargeting campaign took 264 purchases at NZ$22.28 on NZ$5,880.60, 3.10 ROAS on its own attribution setting and 1.80 on Standard 7-day click.",
+      "short": "Jan 1 to Dec 17, 2026: UK retargeting campaign, 264 purchases at NZ$22.28 on its own attribution setting."
+    },
+    {
+      "src": "assets/cases/astra/meta-astra-straps-au-ultimos-30-dias-7d-click-2k-1200.webp",
+      "full": "assets/cases/astra/meta-astra-straps-au-ultimos-30-dias-7d-click-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Meta Ads Manager campaign view for the Astra Straps Australia ad account, last 30 days (Nov 18 to Dec 17, 2026). It compares each campaign's own attribution setting ('7-day click or ...', cut off in the print) with Standard 7-day click. The MULTI catalog campaign shows 6.03 results ROAS on its own setting and 2.72 on Standard 7-day click. Total spend across 64 campaigns is NZ$6,060.97, the account's billing currency (printed as $).",
+      "store": "Astra Straps AU",
+      "source": "meta",
+      "period": "Last 30 days, Nov 18 to Dec 17, 2026 (printed)",
+      "attribution": "Each campaign's own attribution setting next to Standard 7-day click",
+      "caption": "AU ad account in Meta Ads Manager, Nov 18 to Dec 17, 2026: NZ$6,060.97 spent across 64 campaigns; the MULTI catalog campaign at 6.03 ROAS on its own setting, 2.72 on Standard 7-day click.",
+      "short": "Nov 18 to Dec 17, 2026: NZ$6,060.97 spent across 64 AU campaigns."
+    },
+    {
+      "src": "assets/cases/astra/motion-astra-straps-us-top-creatives-ultimos-365-dias-02-tabela-2k-1200.webp",
+      "full": "assets/cases/astra/motion-astra-straps-us-top-creatives-ultimos-365-dias-02-tabela-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Motion Top Creatives report for Astra Straps USA, last 365 days, filtered to 'Ad type is not Feed' and grouped by creative: a monthly ROAS chart for Jan to Dec 2026 above a table of 9 creative groups with Motion AI tags, launch date, ROAS, spend, purchase value, purchases, CTR, CPC, CPA and more in NZ$. The top group, 'BEST 7D | #2 AD | WINNER AD PA...', holds 6 ads with NZ$64,243.32 purchase value, 898 purchases and 1.99 ROAS.",
+      "store": "Astra Straps US",
+      "source": "motion",
+      "period": "Last 365 days preset (dates not printed)",
+      "attribution": "Meta-reported, filter: ad type is not Feed",
+      "caption": "US top creatives in Motion, last 365 days, as a table with a monthly ROAS chart: the top group of 6 ads shows NZ$64,243.32 purchase value, 898 purchases and 1.99 ROAS, Meta-reported.",
+      "short": "Motion table with a monthly ROAS chart, Meta-reported: top group at NZ$64,243.32 purchase value.",
+      "window": "Last 365 days",
+      "crop": {
+        "box": [
+          455,
+          880,
+          560,
+          560
+        ]
+      }
+    },
+    {
+      "src": "assets/cases/astra/motion-astra-straps-au-top-creatives-ultimos-365-dias-2k-1200.webp",
+      "full": "assets/cases/astra/motion-astra-straps-au-top-creatives-ultimos-365-dias-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Motion Top Creatives report for Astra Straps Australia, last 365 days, filtered to 'Ad type is not Feed' and grouped by creative. It is a card grid of the top creatives with Motion AI tags (visual format, messaging theme, intended audience) and ROAS, spend, CPA, CTR, purchase value and purchases in NZ$. The ASTRASTRAPS_PRIMUS image ad is the most efficient: 3.84 ROAS, NZ$20.04 CPA and 257 purchases on NZ$5,149.43 spend.",
+      "store": "Astra Straps AU",
+      "source": "motion",
+      "period": "Last 365 days preset (dates not printed)",
+      "attribution": "Meta-reported, filter: ad type is not Feed",
+      "caption": "AU top creatives in Motion, last 365 days, with Motion AI tags: the ASTRASTRAPS_PRIMUS image ad at 3.84 ROAS, NZ$20.04 CPA and 257 purchases on NZ$5,149.43, Meta-reported.",
+      "short": "Motion, Meta-reported: PRIMUS image at 3.84 ROAS, 257 purchases.",
+      "window": "Last 365 days",
+      "crop": {
+        "box": [
+          727,
+          418,
+          560,
+          560
+        ]
+      }
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-aus-criativos-ultimos-30-dias-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-aus-criativos-ultimos-30-dias-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale Creative Analysis for Astra Straps AUS, Meta ads, Last 30 Days preset (dates not printed). Four selected ads appear as cards with pixel metrics in A$: the catalog ad at 5.69 pixel ROAS, the AERESLIM image at 3.70, the LEAM UGC video at 3.87 and OCT 23 ECHO at 4.45. Below is an ad-level table with hook tactic, visual format, persona and offer type tags, Meta spend, and Meta and Triple Whale conversion value and ROAS.",
+      "store": "Astra Straps AU",
+      "source": "Triple Whale Creatives",
+      "period": "Last 30 Days preset, dates not printed; Nov 19 to Dec 18, 2026 taken from the matching Triple Whale Creative Analysis capture (Last 6 Months)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "AU creatives in Triple Whale, last 30 days: the catalog ad at 5.69, the AERESLIM image at 3.70, the LEAM UGC video at 3.87 and OCT 23 ECHO at 4.45 pixel ROAS, with creative tags in the ad table (A$). TA + PV.",
+      "short": "Catalog ad at 5.69, the AERESLIM image at 3.70 pixel ROAS.",
+      "window": "Last 30 days",
+      "crop": {
+        "box": [
+          283,
+          203,
+          550,
+          550
+        ]
+      }
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-aus-criativos-ultimo-ano-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-aus-criativos-ultimo-ano-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale Creative Analysis for Astra Straps AUS, Meta ads, Last 365 Days preset. Cards for the four top-spending ads, in A$: AD PACK 3 at 1.60 pixel ROAS on A$4,764.69, #1 AD ECHO at 1.91 on A$4,650.58, the ASTRASTRAPS_PRIMUS image at 4.41 on A$3,143.48 and 1# AD - Copy at 2.15 on A$2,726.86. Below, an ad table sorted by spend with tags, Meta spend, and Meta and Triple Whale CV and ROAS.",
+      "store": "Astra Straps AU",
+      "source": "Triple Whale Creatives",
+      "period": "Last 365 Days preset, dates not printed; Dec 19, 2025 to Dec 18, 2026 taken from the matching Triple Whale Creative Analysis capture (Last 6 Months)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "AU creatives in Triple Whale, last 365 days: AD PACK 3 at 1.60 pixel ROAS on A$4,764.69 and #1 AD ECHO at 1.91 on A$4,650.58; the PRIMUS image reached 4.41 on A$3,143.48. TA + PV.",
+      "short": "AD PACK 3 at 1.60 and #1 AD ECHO at 1.91 pixel ROAS, the two top AU ads by spend.",
+      "window": "Last 365 days",
+      "crop": {
+        "box": [
+          283,
+          203,
+          550,
+          550
+        ]
+      }
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-usa-criativos-ultimo-ano-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-usa-criativos-ultimo-ano-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale Creative Analysis for the Astra Straps USA store, Meta ads, Last 365 Days preset, TA + Platform Views. Cards for four ads: a cost-cap ALL COLLECTION ad at US$16,012.97 spend and 1.87 pixel ROAS, #2 AD | WINNER AD PACK 4 at US$15,574.47 and 1.63, All Collection at US$11,345.92 and 2.52, and a second cost-cap ALL COLLECTION ad at US$8,715.05 and 1.69. Below, the ad table has campaign, ad set, tags, Meta spend, and Meta and Triple Whale CV and ROAS.",
+      "store": "Astra Straps US",
+      "source": "Triple Whale Creatives",
+      "period": "Last 365 Days preset, dates not printed; Dec 19, 2025 to Dec 18, 2026 taken from the matching Triple Whale Creative Analysis capture (Last 6 Months)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "US creatives in Triple Whale, last 365 days: the four top Meta ads by spend, led by the ALL COLLECTION catalog ad (US$16,012.97, 1.87 pixel ROAS) and the 'Sport band retirement' static (US$15,574.47, 1.63). TA + PV.",
+      "short": "The four top US Meta ads by spend.",
+      "window": "Last 365 days",
+      "crop": {
+        "box": [
+          283,
+          203,
+          550,
+          550
+        ]
+      }
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-uk-criativos-ultimo-ano-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-uk-criativos-ultimo-ano-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale Creative Analysis for the Astra Straps UK store, Meta ads, Last 365 Days preset, TA + Platform Views. Cards: two untagged 'all collection' catalog ads, one in a broad ad set at 3.54 pixel ROAS on £3,035.75 and one in a warm-audience ad set at 3.41, the #3 AD | AERESLIM-AD001-H2 video at 1.03 on £706.41, and the tagged OCT 23 video at 3.30 on £428.88. Below, the ad table has campaign, ad set, tags, Meta spend, and Meta and Triple Whale CV and ROAS.",
+      "store": "Astra Straps UK",
+      "source": "Triple Whale Creatives",
+      "period": "Last 365 Days preset, dates not printed; Dec 19, 2025 to Dec 18, 2026 taken from the matching Triple Whale Creative Analysis capture (Last 6 Months)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "UK creatives in Triple Whale, last 365 days: two 'all collection' catalog ads, the broad one at 3.54 and the warm-audience one at 3.41 pixel ROAS, and the tagged OCT 23 video at 3.30 on £428.88. TA + PV.",
+      "short": "Two 'all collection' catalog ads at 3.54 and 3.41, the OCT 23 video at 3.30 pixel ROAS.",
+      "window": "Last 365 days",
+      "crop": {
+        "box": [
+          838,
+          203,
+          550,
+          550
+        ]
+      }
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-usa-criativo-detalhe-ultimo-ano-top1-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-usa-criativo-detalhe-ultimo-ano-top1-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale creative detail for the Astra Straps USA store's top Meta ad by spend, Last 365 Days preset: the catalog ad ALL COLLECTION, on a cost cap, in MULTI | USA | RT | Catalog, status 'Ad set paused', with US$16,012.97 ad spend, 709 pixel purchases, US$22.59 pixel CPA, US$29,923.27 pixel conversion value, 1.87 pixel ROAS and 3.25% CTR, next to a braided nylon band catalog preview.",
+      "store": "Astra Straps US",
+      "source": "Triple Whale Creatives",
+      "period": "Last 365 Days preset, dates not printed; Dec 19, 2025 to Dec 18, 2026 taken from the matching Triple Whale Creative Analysis capture (Last 6 Months)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "ALL COLLECTION, the top US Meta ad by spend over the last 365 days (retargeting catalog, on a cost cap): US$16,012.97 spend, 709 pixel purchases, 1.87 pixel ROAS, US$22.59 pixel CPA. Triple Whale, TA + PV.",
+      "short": "ALL COLLECTION catalog ad, top US ad by spend: 1.87 pixel ROAS.",
+      "window": "Last 365 days",
+      "crop": {
+        "box": [
+          1000,
+          500,
+          177,
+          450
+        ],
+        "pad": "#2d2d2d"
+      }
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-usa-criativo-detalhe-ultimo-ano-top3-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-usa-criativo-detalhe-ultimo-ano-top3-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale creative detail for the Astra Straps USA store, Last 365 Days preset: the Meta catalog retargeting ad 'All Collection' (MULTI | USA | RT | Catalog, ad set BOF Audience CATALOG, status 'Paused') with US$11,345.92 ad spend, 660 pixel purchases, US$17.19 pixel CPA, US$28,631.80 pixel conversion value, 2.52 pixel ROAS and 2.14% CTR. The table behind shows 2.90 Meta-reported ROAS for the same ad.",
+      "store": "Astra Straps US",
+      "source": "Triple Whale Creatives",
+      "period": "Last 365 Days preset, dates not printed; Dec 19, 2025 to Dec 18, 2026 taken from the matching Triple Whale Creative Analysis capture (Last 6 Months)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "'All Collection', a US catalog retargeting ad on a BOF audience, last 365 days: US$11,345.92 spend, 660 pixel purchases, 2.52 pixel ROAS (Meta-reported 2.90), US$17.19 pixel CPA. Triple Whale, TA + PV.",
+      "short": "'All Collection' catalog retargeting: 2.52 pixel ROAS.",
+      "window": "Last 365 days",
+      "crop": {
+        "box": [
+          1000,
+          500,
+          177,
+          450
+        ],
+        "pad": "#2d2d2d"
+      }
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-aus-criativo-detalhe-ultimo-ano-top3-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-aus-criativo-detalhe-ultimo-ano-top3-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale creative detail for the Astra Straps AUS store, Last 365 Days preset: the static image ad ASTRASTRAPS_PRIMUS_IMAGEAD_001, a 'Sophisticated yet bold' black band creative (PRIMUS | AUS | PR, ad set A + Broad, status 'Campaign paused'), with A$3,143.48 ad spend, 214 pixel purchases, A$14.69 pixel CPA, A$13,864.55 pixel conversion value, 4.41 pixel ROAS and 1.49% CTR; 4.65 Meta-reported in the table behind.",
+      "store": "Astra Straps AU",
+      "source": "Triple Whale Creatives",
+      "period": "Last 365 Days preset, dates not printed; Dec 19, 2025 to Dec 18, 2026 taken from the matching Triple Whale Creative Analysis capture (Last 6 Months)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "ASTRASTRAPS_PRIMUS_IMAGEAD_001, an AU static image, last 365 days: A$3,143.48 spend, 214 pixel purchases, 4.41 pixel ROAS (Meta-reported 4.65), A$14.69 pixel CPA. Triple Whale, TA + PV.",
+      "short": "PRIMUS static image: 214 pixel purchases, 4.41 pixel ROAS.",
+      "window": "Last 365 days",
+      "crop": {
+        "box": [
+          1000,
+          500,
+          177,
+          450
+        ],
+        "pad": "#2d2d2d"
+      }
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-aus-criativo-detalhe-ultimo-ano-top2-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-aus-criativo-detalhe-ultimo-ano-top2-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale creative detail for the Astra Straps AUS store, Last 365 Days preset: '#1 AD | ASTRASTRAPS-ECHO-VIDEOAD004-US…', a UGC before-and-after video in a paused campaign, with A$4,650.58 ad spend, 135 pixel purchases, A$34.45 pixel CPA, A$8,877.95 pixel conversion value, 1.91 pixel ROAS and 1.49% CTR. Tags: bold claim, before/after, product showcase, UGC style, casual handheld video.",
+      "store": "Astra Straps AU",
+      "source": "Triple Whale Creatives",
+      "period": "Last 365 Days preset, dates not printed; Dec 19, 2025 to Dec 18, 2026 taken from the matching Triple Whale Creative Analysis capture (Last 6 Months)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "#1 AD | ASTRASTRAPS-ECHO-VIDEOAD004, an AU UGC before-and-after video, last 365 days: A$4,650.58 spend, 135 pixel purchases, 1.91 pixel ROAS, A$34.45 pixel CPA. Triple Whale, TA + PV.",
+      "short": "#1 AD ECHO UGC video: 1.91 pixel ROAS.",
+      "window": "Last 365 days",
+      "crop": {
+        "box": [
+          1000,
+          500,
+          177,
+          450
+        ],
+        "pad": "#2d2d2d"
+      }
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-uk-criativo-detalhe-ultimo-ano-top1-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-uk-criativo-detalhe-ultimo-ano-top1-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale creative detail for the Astra Straps UK store, Last 365 Days preset: the broad catalog ad 'all collection' in a paused campaign, the top UK ad by spend, with £3,035.75 ad spend, 358 pixel purchases, £8.48 pixel CPA, £10,735.85 pixel conversion value, 3.54 pixel ROAS and 3.35% CTR. No creative tags; the Meta preview shows a strap catalog card, and the table behind lists 3.39 Meta-reported ROAS.",
+      "store": "Astra Straps UK",
+      "source": "Triple Whale Creatives",
+      "period": "Last 365 Days preset, dates not printed; Dec 19, 2025 to Dec 18, 2026 taken from the matching Triple Whale Creative Analysis capture (Last 6 Months)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "'all collection' in the broad ad set, the top UK Meta ad by spend over the last 365 days (broad catalog): £3,035.75 spend, 358 pixel purchases, 3.54 pixel ROAS (Meta-reported 3.39), £8.48 pixel CPA. Triple Whale, TA + PV.",
+      "short": "'all collection', broad, top UK ad by spend: 3.54 pixel ROAS.",
+      "window": "Last 365 days",
+      "crop": {
+        "box": [
+          1000,
+          500,
+          177,
+          450
+        ],
+        "pad": "#2d2d2d"
+      }
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-uk-criativo-detalhe-ultimo-ano-top2-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-uk-criativo-detalhe-ultimo-ano-top2-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale Creative Analysis for the Astra Straps UK store (Meta channel, TA + Platform Views, Last 365 Days preset, dates not printed): detail modal for the active warm-audience catalog ad 'all collection', the same ad as the UK 30-day detail seen over a longer window, showing £2,626.54 ad spend, 295 pixel purchases, £8.90 pixel CPA, £8,944.53 pixel conversion value, 3.41 pixel ROAS and 2.51% CTR. The ad has no creative tagging.",
+      "store": "Astra Straps UK",
+      "source": "Triple Whale Creatives",
+      "period": "Last 365 Days preset, dates not printed; Dec 19, 2025 to Dec 18, 2026 taken from the matching Triple Whale Creative Analysis capture (Last 6 Months)",
+      "attribution": "Triple Attribution + Platform Views",
+      "caption": "'all collection', the same warm-audience catalog ad as the UK 30-day detail, over the last 365 days: £2,626.54 spend, 295 pixel purchases, 3.41 pixel ROAS, £8.90 pixel CPA. Triple Whale, TA + PV.",
+      "short": "'all collection', warm audience: 3.41 pixel ROAS.",
+      "window": "Last 365 days",
+      "crop": {
+        "box": [
+          1000,
+          500,
+          177,
+          450
+        ],
+        "pad": "#2d2d2d"
+      }
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-us-google-esse-ano-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-us-google-esse-ano-2k.webp",
+      "w": 2560,
+      "h": 1418,
+      "alt": "Triple Whale Attribution for Astra Straps USA, Google Ads channel, This Year preset (dates not printed, no comparison): 39 Google campaigns with US$780,255.00 total spend, 1.80 Google-reported ROAS and 2.04 Triple Whale ROAS, 35,808 purchases and US$1,589,206.94 Triple Whale conversion value; the largest campaign, APPLE BANDS CATCH ALL | SHOPPING, spent US$402,719.37 at 1.79 Google ROAS. Unlinked campaign-ID rows are blurred.",
+      "store": "Astra Straps US",
+      "source": "triple-whale",
+      "period": "This Year preset, dates not printed; 2026 taken from the matching Meta Ads Manager capture (This Year)",
+      "attribution": "Google-reported ROAS next to Triple Whale ROAS",
+      "caption": "Google Ads, US store, 2026 to date: 39 campaigns, US$780,255.00 spend at 1.80 Google-reported ROAS; APPLE BANDS CATCH ALL | SHOPPING spent US$402,719.37 at 1.79. Triple Whale's 2.04 includes unlinked rows with no spend.",
+      "short": "US, 2026 to date: US$780,255.00 spend, 1.80 Google-reported ROAS."
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-us-google-ultimos-30-dias-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-us-google-ultimos-30-dias-2k.webp",
+      "w": 2560,
+      "h": 1304,
+      "alt": "Triple Whale Attribution for Astra Straps USA, Google Ads channel, Last 30 Days preset (no dates printed), TA + Platform Views: 20 campaigns with US$97,196.75 spend, 1.68 Google-reported ROAS, 2.05 Triple Whale ROAS, 4,521 purchases and US$199,046.45 Triple Whale conversion value. APPLE BANDS CATCH ALL | SHOPPING spent US$53,982.48 at 1.65 and the brand campaign US$1,901.94 at 5.29. One campaign-ID row is blurred.",
+      "store": "Astra Straps US",
+      "source": "triple-whale",
+      "period": "Last 30 Days preset, dates not printed; Nov 18 to Dec 17 taken from the matching Triple Whale Google Ads capture (Last 30 Days), 2026 from the matching Meta Ads Manager capture (Last 30 Days)",
+      "attribution": "Google-reported ROAS next to Triple Whale ROAS",
+      "caption": "Google Ads, US store, last 30 days: 20 campaigns, US$97,196.75 spend at 1.68 Google-reported ROAS; APPLE BANDS CATCH ALL | SHOPPING spent US$53,982.48 at 1.65. Triple Whale's 2.05 includes unlinked rows with no spend.",
+      "short": "US, last 30 days: US$97,196.75 spend, 1.68 Google-reported ROAS."
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-au-google-esse-ano-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-au-google-esse-ano-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale Attribution for Astra Straps AUS, Google Ads channel, This Year preset (the Channel Overlap panel prints 'Jan 1 - Dec 17'): 11 campaigns with A$285,656.63 total spend, 1.78 Google-reported ROAS and 1.85 Triple Whale ROAS, 8,455 purchases and A$528,843.65 Triple Whale conversion value, including unlinked Google Shopping (A$22,329.43) and Triple Survey (A$2,361.74) rows; the Live Orders feed below has its order numbers blurred.",
+      "store": "Astra Straps AU",
+      "source": "triple-whale",
+      "period": "This Year preset, Jan 1 to Dec 17 as printed; 2026 taken from the matching Meta Ads Manager capture (This Year)",
+      "attribution": "Google-reported ROAS next to Triple Whale ROAS",
+      "caption": "Google Ads, AU store, 2026 to date (Jan 1 to Dec 17 as printed): 11 campaigns, A$285,656.63 spend at 1.78 Google-reported ROAS (Triple Whale 1.85, including unlinked Shopping and survey rows). Triple Whale Attribution.",
+      "short": "AU, 2026 to date: A$285,656.63 spend, 1.78 Google-reported ROAS."
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-au-google-ultimos-30-dias-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-au-google-ultimos-30-dias-2k.webp",
+      "w": 2560,
+      "h": 1440,
+      "alt": "Triple Whale Attribution for Astra Straps AUS, Google Ads channel, Last 30 Days preset (the Channel Overlap panel prints 'Nov 18 - Dec 17'), TA + Platform Views: 9 campaigns with A$45,529.76 spend, 1.78 Google-reported ROAS, 1.89 Triple Whale ROAS, 1,411 purchases and A$86,223.21 Triple Whale conversion value. APPLE STRAPS CATCH ALL | SHOPPING spent A$19,560.65 at 1.67 and BRAND CAMPAIGN | AUS A$680.27 at 8.48. Order numbers are blurred.",
+      "store": "Astra Straps AU",
+      "source": "triple-whale",
+      "period": "Last 30 Days preset, Nov 18 to Dec 17 as printed; 2026 taken from the matching Meta Ads Manager capture (Last 30 Days)",
+      "attribution": "Google-reported ROAS next to Triple Whale ROAS",
+      "caption": "Google Ads, AU store, last 30 days (Nov 18 to Dec 17 as printed): 9 campaigns, A$45,529.76 spend at 1.78 Google-reported ROAS; APPLE STRAPS CATCH ALL | SHOPPING spent A$19,560.65 at 1.67. Triple Whale Attribution.",
+      "short": "AU, last 30 days: A$45,529.76 spend, 1.78 Google-reported ROAS."
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-uk-google-esse-ano-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-uk-google-esse-ano-2k.webp",
+      "w": 2560,
+      "h": 1350,
+      "alt": "Triple Whale Attribution for Astra Straps UK, Google Ads channel, This Year preset (dates not printed, no comparison): 21 campaigns with £118,694.05 total spend, 1.90 Google-reported ROAS and 1.88 Triple Whale ROAS, 6,913 purchases and £223,733.58 Triple Whale conversion value; the largest campaign, ALL APPLE STRAPS | CATCH ALL, spent £54,633.18 at 1.86 Google ROAS. Unlinked campaign-ID rows are blurred and the right-most columns are cut off.",
+      "store": "Astra Straps UK",
+      "source": "triple-whale",
+      "period": "This Year preset, dates not printed; 2026 taken from the matching Meta Ads Manager capture (This Year)",
+      "attribution": "Google-reported ROAS next to Triple Whale ROAS",
+      "caption": "Google Ads, UK store, 2026 to date: 21 campaigns, £118,694.05 spend at 1.90 Google-reported ROAS; ALL APPLE STRAPS | CATCH ALL spent £54,633.18 at 1.86. Triple Whale Attribution.",
+      "short": "UK, 2026 to date: £118,694.05 spend, 1.90 Google-reported ROAS."
+    },
+    {
+      "src": "assets/cases/astra/triplewhale-astra-straps-uk-google-ultimos-30-dias-2k-1200.webp",
+      "full": "assets/cases/astra/triplewhale-astra-straps-uk-google-ultimos-30-dias-2k.webp",
+      "w": 2560,
+      "h": 1056,
+      "alt": "Triple Whale Attribution for Astra Straps UK, Google Ads channel, Last 30 Days preset (no dates printed), TA + Platform Views: 14 campaigns with £14,037.99 spend, 1.91 Google-reported ROAS, 1.92 Triple Whale ROAS, 851 purchases and £26,992.25 Triple Whale conversion value. ALL APPLE STRAPS | CATCH ALL spent £8,695.89 at 1.79 and BRAND | UK £129.15 at 15.66. Campaign-ID rows are blurred.",
+      "store": "Astra Straps UK",
+      "source": "triple-whale",
+      "period": "Last 30 Days preset, dates not printed; Nov 18 to Dec 17, 2026 taken from the matching Triple Whale Google Ads capture (Last 30 Days)",
+      "attribution": "Google-reported ROAS next to Triple Whale ROAS",
+      "caption": "Google Ads, UK store, last 30 days: 14 campaigns, £14,037.99 spend at 1.91 Google-reported ROAS; ALL APPLE STRAPS | CATCH ALL spent £8,695.89 at 1.79. Triple Whale Attribution.",
+      "short": "UK, last 30 days: £14,037.99 spend, 1.91 Google-reported ROAS."
+    },
+    {
+      "src": "assets/cases/thumbs/astra-60-ads-launch.webp",
+      "full": "assets/astra-60-ads-launch.png",
+      "w": 2000,
+      "h": 1005,
+      "alt": "Astra Straps creative launch: 60 new ads ready to publish in one round",
+      "store": "Astra Straps US",
+      "source": "meta",
+      "period": "Sep 8 to Oct 7, 2026 view (printed)",
+      "attribution": "",
+      "caption": "US ad account in Meta Ads Manager: one launch round with 60 new ads to review and publish at once (reporting view Sep 8 to Oct 7, 2026).",
+      "wide": true,
+      "short": "One launch round: 60 new ads to review and publish at once.",
+      "window": "Sep 8 to Oct 7, 2026",
+      "crop": {
+        "box": [
+          45,
+          255,
+          460,
+          460
+        ]
+      }
+    },
+    {
+      "src": "assets/cases/thumbs/astra-mobile-1.webp",
+      "full": "assets/astra-mobile-1.png",
+      "w": 552,
+      "h": 1200,
+      "alt": "Astra Straps CBO scale and prospecting campaigns",
+      "store": "Astra Straps US",
+      "source": "meta",
+      "period": "Last 30 days (dates not printed)",
+      "attribution": "",
+      "caption": "US ad account, Meta Ads Manager app, last 30 days (dates not printed): CBO scale at NZ$26.76 and CBO prospecting at NZ$82.32 per website purchase."
+    },
+    {
+      "src": "assets/cases/thumbs/astra-mobile-2.webp",
+      "full": "assets/astra-mobile-2.png",
+      "w": 552,
+      "h": 1200,
+      "alt": "Astra Straps conversion campaign at NZ$21.11 CPA",
+      "store": "Astra Straps US",
+      "source": "meta",
+      "period": "Last 30 days (dates not printed)",
+      "attribution": "",
+      "caption": "US ad account, Meta Ads Manager app, last 30 days (dates not printed): conversion campaign at NZ$21.11 and the cost-cap broad campaign at NZ$20.40 per website purchase.",
+      "short": "App, last 30 days: the cost-cap broad campaign at NZ$20.40 per purchase."
+    },
+    {
+      "src": "assets/cases/thumbs/astra-mobile-3.webp",
+      "full": "assets/astra-mobile-3.png",
+      "w": 552,
+      "h": 1200,
+      "alt": "Astra Straps remarketing campaign at NZ$30.68 CPA",
+      "store": "Astra Straps US",
+      "source": "meta",
+      "period": "Last 30 days (dates not printed)",
+      "attribution": "",
+      "caption": "US ad account, Meta Ads Manager app, last 30 days (dates not printed): the cost-cap remarketing campaign at NZ$30.68 per website purchase, 149 purchases on NZ$4.57K."
+    },
+    {
+      "src": "assets/cases/thumbs/astra-rmkt-card.webp",
+      "full": "assets/astra-rmkt-card.jpg",
+      "w": 1206,
+      "h": 641,
+      "alt": "Astra Straps remarketing campaign card",
+      "store": "",
+      "source": "meta",
+      "period": "",
+      "attribution": "",
+      "caption": "Remarketing campaign card, Meta Ads Manager app (store and period not printed): 10 website purchases at NZ$15.32 on NZ$153.16."
+    }
+  ],
+  "sections": [
+    {
+      "id": "meta-2026",
+      "title": "Meta",
+      "lead": "2026 to date, CPA is US$20.01 in the US, A$26.67 in AU and £9.81 in the UK. In the last 30 days, with Black Friday and Cyber Monday inside, ROAS was 2.40, 3.97 and 2.99.",
+      "switch": "Store",
+      "items": [
+        {
+          "full": "assets/cases/astra/triplewhale-astra-straps-us-meta-esse-ano-2k.webp",
+          "tab": "US"
+        },
+        {
+          "full": "assets/cases/astra/triplewhale-astra-straps-us-meta-ultimos-30-dias-2k.webp",
+          "tab": "US"
+        },
+        {
+          "full": "assets/cases/astra/triplewhale-astra-straps-au-meta-esse-ano-2k.webp",
+          "tab": "AU"
+        },
+        {
+          "full": "assets/cases/astra/triplewhale-astra-straps-au-meta-ultimos-30-dias-2k.webp",
+          "tab": "AU"
+        },
+        {
+          "full": "assets/cases/astra/triplewhale-astra-straps-uk-meta-esse-ano-2k.webp",
+          "tab": "UK"
+        },
+        {
+          "full": "assets/cases/astra/triplewhale-astra-straps-uk-meta-ultimos-30-dias-2k.webp",
+          "tab": "UK"
+        }
+      ],
+      "stack": true
+    },
+    {
+      "id": "ads-manager",
+      "title": "Meta Ads Manager",
+      "lead": "Campaigns run on cost caps and bid caps. Spend and results are in NZ$, the ad-account currency.",
+      "switch": "Store",
+      "items": [
+        {
+          "full": "assets/cases/astra/meta-astra-straps-us-esse-ano-7d-click-2k.webp",
+          "tab": "US"
+        },
+        {
+          "full": "assets/astra-mobile-2.png",
+          "tab": "US"
+        },
+        {
+          "full": "assets/cases/astra/meta-astra-straps-au-esse-ano-7d-click-2k.webp",
+          "tab": "AU"
+        },
+        {
+          "full": "assets/cases/astra/meta-astra-straps-au-ultimos-30-dias-7d-click-2k.webp",
+          "tab": "AU"
+        },
+        {
+          "full": "assets/cases/astra/meta-astra-straps-uk-esse-ano-7d-click-2k.webp",
+          "tab": "UK"
+        }
+      ]
+    },
+    {
+      "id": "google-ads",
+      "title": "Google Ads",
+      "lead": "Google-reported ROAS, 2026 to date: 1.80 in the US, 1.78 in AU, 1.90 in the UK.",
+      "switch": "Store",
+      "items": [
+        {
+          "full": "assets/cases/astra/triplewhale-astra-straps-us-google-esse-ano-2k.webp",
+          "tab": "US"
+        },
+        {
+          "full": "assets/cases/astra/triplewhale-astra-straps-us-google-ultimos-30-dias-2k.webp",
+          "tab": "US"
+        },
+        {
+          "full": "assets/cases/astra/triplewhale-astra-straps-au-google-esse-ano-2k.webp",
+          "tab": "AU"
+        },
+        {
+          "full": "assets/cases/astra/triplewhale-astra-straps-au-google-ultimos-30-dias-2k.webp",
+          "tab": "AU"
+        },
+        {
+          "full": "assets/cases/astra/triplewhale-astra-straps-uk-google-esse-ano-2k.webp",
+          "tab": "UK"
+        },
+        {
+          "full": "assets/cases/astra/triplewhale-astra-straps-uk-google-ultimos-30-dias-2k.webp",
+          "tab": "UK"
+        }
+      ]
+    },
+    {
+      "id": "store-totals",
+      "title": "Store totals, all channels",
+      "lead": "2026 to date, each store in its own currency. Prints show sales and ad spend; other metrics are blurred.",
+      "switch": "Store",
+      "items": [
+        {
+          "full": "assets/cases/astra/triplewhale-astra-straps-us-summary-esse-ano-2k.webp",
+          "tab": "US"
+        },
+        {
+          "full": "assets/cases/astra/triplewhale-astra-straps-au-summary-esse-ano-2k.webp",
+          "tab": "AU"
+        },
+        {
+          "full": "assets/cases/astra/triplewhale-astra-straps-uk-summary-esse-ano-2k.webp",
+          "tab": "UK"
+        }
+      ]
+    }
+  ],
+  "creatives": {
+    "id": "creatives",
+    "title": "Creatives",
+    "lead": "Every creative starts in a test campaign and moves to its own scaling campaign once it sells under the CPA ceiling.",
+    "switch": "Store",
+    "items": [
+      {
+        "full": "assets/cases/astra/triplewhale-astra-straps-usa-criativos-ultimo-ano-2k.webp",
+        "tab": "US"
+      },
+      {
+        "full": "assets/cases/astra/triplewhale-astra-straps-usa-criativo-detalhe-ultimo-ano-top1-2k.webp",
+        "tab": "US"
+      },
+      {
+        "full": "assets/cases/astra/triplewhale-astra-straps-usa-criativo-detalhe-ultimo-ano-top2-2k.webp",
+        "tab": "US"
+      },
+      {
+        "full": "assets/cases/astra/triplewhale-astra-straps-usa-criativo-detalhe-ultimo-ano-top3-2k.webp",
+        "tab": "US"
+      },
+      {
+        "full": "assets/cases/astra/motion-astra-straps-us-top-creatives-ultimos-365-dias-01-2k.webp",
+        "tab": "US"
+      },
+      {
+        "full": "assets/cases/astra/motion-astra-straps-us-top-creatives-ultimos-365-dias-02-tabela-2k.webp",
+        "tab": "US"
+      },
+      {
+        "full": "assets/cases/astra/triplewhale-astra-straps-usa-criativos-ultimos-30-dias-2k.webp",
+        "tab": "US"
+      },
+      {
+        "full": "assets/cases/astra/triplewhale-astra-straps-usa-criativo-detalhe-ultimos-30-dias-top1-2k.webp",
+        "tab": "US"
+      },
+      {
+        "full": "assets/astra-60-ads-launch.png",
+        "tab": "US"
+      },
+      {
+        "full": "assets/cases/astra/triplewhale-astra-straps-aus-criativos-ultimo-ano-2k.webp",
+        "tab": "AU"
+      },
+      {
+        "full": "assets/cases/astra/triplewhale-astra-straps-aus-criativo-detalhe-ultimo-ano-top2-2k.webp",
+        "tab": "AU"
+      },
+      {
+        "full": "assets/cases/astra/triplewhale-astra-straps-aus-criativo-detalhe-ultimo-ano-top3-2k.webp",
+        "tab": "AU"
+      },
+      {
+        "full": "assets/cases/astra/motion-astra-straps-au-top-creatives-ultimos-365-dias-2k.webp",
+        "tab": "AU"
+      },
+      {
+        "full": "assets/cases/astra/triplewhale-astra-straps-aus-criativos-ultimos-30-dias-2k.webp",
+        "tab": "AU"
+      },
+      {
+        "full": "assets/cases/astra/triplewhale-astra-straps-aus-criativo-detalhe-ultimos-30-dias-top1-2k.webp",
+        "tab": "AU"
+      },
+      {
+        "full": "assets/cases/astra/triplewhale-astra-straps-uk-criativos-ultimo-ano-2k.webp",
+        "tab": "UK"
+      },
+      {
+        "full": "assets/cases/astra/triplewhale-astra-straps-uk-criativo-detalhe-ultimo-ano-top1-2k.webp",
+        "tab": "UK"
+      },
+      {
+        "full": "assets/cases/astra/triplewhale-astra-straps-uk-criativo-detalhe-ultimo-ano-top2-2k.webp",
+        "tab": "UK"
+      },
+      {
+        "full": "assets/cases/astra/triplewhale-astra-straps-uk-criativo-detalhe-ultimos-30-dias-top1.webp",
+        "tab": "UK"
+      }
+    ]
+  }
+}

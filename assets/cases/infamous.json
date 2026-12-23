@@ -1,0 +1,109 @@
+{
+  "slug": "infamous",
+  "index": 3,
+  "anchor": "infamous",
+  "brand": "Infamous Paintball",
+  "logo": {
+    "src": "assets/infamous-logo.png",
+    "w": 790,
+    "h": 788,
+    "plate": "dark",
+    "alt": "Infamous Paintball"
+  },
+  "file": "infamous-paintball / meta / motionapp",
+  "tagline": "$100 to $500+ aov · product-split structure",
+  "tags": [
+    "sporting goods",
+    "e-commerce",
+    "USA"
+  ],
+  "facts": {
+    "role": "",
+    "period": "30 days",
+    "markets": "USA"
+  },
+  "headline_html": "<em>$8.79 cost per purchase.</em><br>1,116 purchases in 30 days at 23x ROAS.",
+  "lede": "Premium competitive paintball gear with $100 to $500+ AOV. Each product category got its own campaign and its own testing environment, with a full-funnel retargeting layer on top.",
+  "body": [
+    "Premium competitive paintball gear with $100 to $500+ AOV. Each product category got its own campaign and its own testing environment, with a full-funnel retargeting layer on top. $229K attributed revenue from $9.8K spend."
+  ],
+  "metrics": [
+    {
+      "label": "Cost per purchase",
+      "value": "$8.79"
+    },
+    {
+      "label": "Purchases · 30d",
+      "value": "1,116"
+    },
+    {
+      "label": "Avg ROAS · 30d",
+      "value": "23x"
+    },
+    {
+      "label": "Ads · 54 campaigns",
+      "value": "770"
+    }
+  ],
+  "cover": {
+    "src": "assets/infamous-product.jpg",
+    "w": 1080,
+    "h": 1080,
+    "alt": "Infamous Paintball gear",
+    "tag": "product-split",
+    "thumb": "assets/cases/thumbs/infamous-product.webp"
+  },
+  "sources_line": "Meta Ads Manager · MotionApp: remarketing holds six months in, best creative at 148x",
+  "items": [
+    {
+      "src": "assets/cases/thumbs/infamous-campaigns-roas.webp",
+      "full": "assets/infamous-campaigns-roas.png",
+      "w": 1918,
+      "h": 969,
+      "alt": "Infamous campaigns in Meta Ads Manager",
+      "store": "",
+      "source": "meta",
+      "period": "",
+      "attribution": "",
+      "caption": "",
+      "wide": true
+    },
+    {
+      "src": "assets/cases/thumbs/infamous-adsets-jun2026.webp",
+      "full": "assets/infamous-adsets-jun2026.png",
+      "w": 1742,
+      "h": 968,
+      "alt": "Infamous ad sets June 2026",
+      "store": "",
+      "source": "meta",
+      "period": "June 2026",
+      "attribution": "",
+      "caption": "",
+      "wide": true
+    },
+    {
+      "src": "assets/cases/thumbs/infamous-motion-top-creatives.webp",
+      "full": "assets/infamous-motion-top-creatives.png",
+      "w": 2000,
+      "h": 1299,
+      "alt": "Infamous top creatives in MotionApp",
+      "store": "",
+      "source": "motion",
+      "period": "",
+      "attribution": "",
+      "caption": ""
+    },
+    {
+      "src": "assets/cases/thumbs/infamous-motion-creatives-148x.webp",
+      "full": "assets/infamous-motion-creatives-148x.png",
+      "w": 2000,
+      "h": 1299,
+      "alt": "Infamous best creative at 148x ROAS",
+      "store": "",
+      "source": "motion",
+      "period": "",
+      "attribution": "",
+      "caption": ""
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "magic-bra",
+  "index": 7,
+  "anchor": "magicbra",
+  "brand": "Magic Bra",
+  "logo": {
+    "src": "assets/magic-logo.png",
+    "w": 600,
+    "h": 104,
+    "plate": "white",
+    "alt": "Magic Bra"
+  },
+  "file": "magic-bra / meta / triplewhale",
+  "tagline": "front-closure comfort bras · creative testing",
+  "tags": [
+    "intimates",
+    "e-commerce",
+    "UK & US"
+  ],
+  "facts": {
+    "role": "SDW Group: Meta Media Buyer, then Paid Social & Creative Strategist, now Paid Social & Creative Strategy Lead",
+    "period": "",
+    "markets": "UK & US"
+  },
+  "headline_html": "<em>£67,443 revenue</em>, up 320%.<br>2.23x ROAS on 243% more spend.",
+  "lede": "Boutique-quality front-closure comfort bras, sold across the UK and US.",
+  "body": [
+    "Boutique-quality front-closure comfort bras, sold across the UK and US. The account was close to flat when I took it. I ran front-closure \"solve the pain\" angles for an older demographic, structured prospecting into remarketing, and kept testing creatives, which pushed ad spend up 243%. Revenue climbed even faster, up 320%."
+  ],
+  "metrics": [
+    {
+      "label": "Revenue · +320%",
+      "value": "£67.4K"
+    },
+    {
+      "label": "Ad spend · +243%",
+      "value": "£30.2K"
+    },
+    {
+      "label": "ROAS",
+      "value": "2.23x"
+    }
+  ],
+  "cover": {
+    "src": "assets/magic-cover.jpg",
+    "w": 800,
+    "h": 800,
+    "alt": "Magic Bra front-closure comfort bra",
+    "tag": "creative testing",
+    "thumb": "assets/cases/thumbs/magic-cover.webp"
+  },
+  "shots_title": "Products",
+  "sources_line": "Figures above: Triple Whale",
+  "gallery_cols": 3,
+  "items": [
+    {
+      "src": "assets/cases/thumbs/magic-p1.webp",
+      "full": "assets/magic-p1.jpg",
+      "w": 600,
+      "h": 600,
+      "alt": "Magic Bra front-zip comfort bra in lilac",
+      "store": "",
+      "source": "product",
+      "period": "",
+      "attribution": "",
+      "caption": ""
+    },
+    {
+      "src": "assets/cases/thumbs/magic-p2.webp",
+      "full": "assets/magic-p2.jpg",
+      "w": 600,
+      "h": 600,
+      "alt": "Magic Bra front-closure bra product shot",
+      "store": "",
+      "source": "product",
+      "period": "",
+      "attribution": "",
+      "caption": ""
+    },
+    {
+      "src": "assets/cases/thumbs/magic-p3.webp",
+      "full": "assets/magic-p3.jpg",
+      "w": 600,
+      "h": 600,
+      "alt": "Magic Bra comfort bra product shot",
+      "store": "",
+      "source": "product",
+      "period": "",
+      "attribution": "",
+      "caption": ""
+    }
+  ]
+}
