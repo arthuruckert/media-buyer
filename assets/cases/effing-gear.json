@@ -1,0 +1,96 @@
+{
+  "slug": "effing-gear",
+  "index": 4,
+  "anchor": "effinggear",
+  "brand": "Effing Gear",
+  "logo": {
+    "src": "assets/eg-logo.png",
+    "w": 2327,
+    "h": 734,
+    "plate": "white",
+    "alt": "Effing Gear"
+  },
+  "file": "effing-gear / meta / rebuild",
+  "tagline": "blue-collar headwear · 322 → 2 layers",
+  "tags": [
+    "workwear",
+    "e-commerce",
+    "USA"
+  ],
+  "facts": {
+    "role": "",
+    "period": "30 days",
+    "markets": "USA"
+  },
+  "headline_html": "Inherited <em>322 chaotic campaigns.</em><br>Rebuilt to 1,083 purchases at $26 CPA.",
+  "lede": "Bold workwear headwear for American blue-collar workers.",
+  "body": [
+    "Bold workwear headwear for American blue-collar workers. I took over an account fragmented by previous media buyers and rebuilt it into two clean layers: evergreen scaling plus a dedicated creative testing layer. UGC hooks built around blue-collar identity beat branded content in every ad set."
+  ],
+  "metrics": [
+    {
+      "label": "Cost per purchase",
+      "value": "$26"
+    },
+    {
+      "label": "Purchases · 30d",
+      "value": "1,083"
+    },
+    {
+      "label": "Revenue · 30d",
+      "value": "$47K"
+    },
+    {
+      "label": "Campaigns → layers",
+      "value": "322→2"
+    }
+  ],
+  "cover": {
+    "src": "assets/eg-product.jpg",
+    "w": 612,
+    "h": 612,
+    "alt": "Effing Gear snapback hats",
+    "tag": "account rebuild",
+    "thumb": "assets/cases/thumbs/eg-product.webp"
+  },
+  "sources_line": "Meta Ads Manager · winning UGC hook: \"I bought 4 of these in the last 6 months\"",
+  "items": [
+    {
+      "src": "assets/cases/thumbs/eg-campaigns.webp",
+      "full": "assets/eg-campaigns.png",
+      "w": 1920,
+      "h": 1080,
+      "alt": "Effing Gear campaigns in Meta Ads Manager",
+      "store": "",
+      "source": "meta",
+      "period": "",
+      "attribution": "",
+      "caption": ""
+    },
+    {
+      "src": "assets/cases/thumbs/eg-adsets-roas.webp",
+      "full": "assets/eg-adsets-roas.png",
+      "w": 1920,
+      "h": 1080,
+      "alt": "Effing Gear ad sets",
+      "store": "",
+      "source": "meta",
+      "period": "",
+      "attribution": "",
+      "caption": ""
+    },
+    {
+      "src": "assets/cases/thumbs/eg-ads-ugc.webp",
+      "full": "assets/eg-ads-ugc.png",
+      "w": 1920,
+      "h": 1080,
+      "alt": "Effing Gear winning UGC ads",
+      "store": "",
+      "source": "meta",
+      "period": "",
+      "attribution": "",
+      "caption": "",
+      "wide": true
+    }
+  ]
+}

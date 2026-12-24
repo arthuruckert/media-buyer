@@ -1,0 +1,96 @@
+{
+  "slug": "urban-air",
+  "index": 1,
+  "anchor": "urbanair",
+  "brand": "Urban Air Adventure Park",
+  "logo": {
+    "src": "assets/ua-logo-white.png",
+    "w": 313,
+    "h": 250,
+    "plate": "plain",
+    "alt": "Urban Air Adventure Park"
+  },
+  "file": "urban-air / meta / 2026-ytd",
+  "tagline": "enterprise · 770+ ad sets · sigma + ads manager",
+  "tags": [
+    "family entertainment",
+    "multi-location",
+    "USA"
+  ],
+  "facts": {
+    "role": "Media Coordinator at Goodway Group",
+    "period": "Data shown: Jan to Sep 2026",
+    "markets": "USA"
+  },
+  "headline_html": "<em>$25.2M in revenue, Jan to Sep 2026.</em><br>114,381 purchases at a $48.33 CPA.",
+  "lede": "One of the largest indoor adventure park chains in the US.",
+  "body": [
+    "One of the largest indoor adventure park chains in the US. This is enterprise-scale Meta: 770+ ad sets in rotation under a strict naming taxonomy, budget split by campaign type (Tickets 45%, Birthday parties 38%, Memberships 16%, Grand Openings) and weighted 86% to lower funnel, with performance read park by park. From January to September 2026, Meta alone drove 114,381 purchases and $25.2M in revenue, from 446M impressions and 1.6M site visits. September by itself: $3.07M in revenue at 3.99x, with the top ad set delivering 1,388 ticket purchases."
+  ],
+  "metrics": [
+    {
+      "label": "Revenue · Jan to Sep 2026",
+      "value": "$25.2M"
+    },
+    {
+      "label": "CPA · meta only",
+      "value": "$48.33"
+    },
+    {
+      "label": "Ad sets in rotation",
+      "value": "770+"
+    },
+    {
+      "label": "Purchases · 4.55x ROAS",
+      "value": "114,381"
+    }
+  ],
+  "cover": {
+    "src": "assets/ua-cover.jpg",
+    "w": 980,
+    "h": 1299,
+    "alt": "Urban Air Adventure Park go-kart attraction",
+    "tag": "enterprise scale",
+    "thumb": "assets/cases/thumbs/ua-cover.webp"
+  },
+  "sources_line": "Sigma reporting (Meta only) · Meta Ads Manager: $48.33 CPA and 1.6M site visits, 2026 year to date",
+  "items": [
+    {
+      "src": "assets/cases/thumbs/ua-dashboard-ytd.webp",
+      "full": "assets/ua-dashboard-ytd.png",
+      "w": 2000,
+      "h": 973,
+      "alt": "Urban Air Meta-only reporting, 2026 year to date: $25.2M revenue, 4.55x ROAS, total spend blurred",
+      "store": "",
+      "source": "sigma",
+      "period": "Jan to Sep 2026",
+      "attribution": "Meta only",
+      "caption": "",
+      "wide": true
+    },
+    {
+      "src": "assets/cases/thumbs/ua-dashboard.webp",
+      "full": "assets/ua-dashboard.png",
+      "w": 2000,
+      "h": 973,
+      "alt": "Urban Air Meta reporting, September 2026: $3.07M revenue, 3.99x ROAS",
+      "store": "",
+      "source": "sigma",
+      "period": "September 2026",
+      "attribution": "Meta only",
+      "caption": ""
+    },
+    {
+      "src": "assets/cases/thumbs/ua-adsets-30d.webp",
+      "full": "assets/ua-adsets-30d.png",
+      "w": 2000,
+      "h": 973,
+      "alt": "Urban Air ad sets, last 30 days: 39.2M impressions, top ad set 1,388 purchases, total spend blurred",
+      "store": "",
+      "source": "meta",
+      "period": "Last 30 days",
+      "attribution": "",
+      "caption": ""
+    }
+  ]
+}
