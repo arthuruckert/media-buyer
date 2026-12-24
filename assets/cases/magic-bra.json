@@ -62,6 +62,32 @@
   "gallery_cols": 3,
   "items": [
     {
+      "src": "assets/cases/google/triplewhale-magic-bra-us-google-esse-ano-2k-1200.webp",
+      "full": "assets/cases/google/triplewhale-magic-bra-us-google-esse-ano-2k.webp",
+      "w": 2560,
+      "h": 1312,
+      "alt": "Triple Whale Attribution for Magic Bra USA, Google Ads channel, This Year preset (dates not printed, no comparison), TA + Platform Views: 35 campaigns at 1.85 Google-reported ROAS and 1.81 Triple Whale ROAS, 9,001 purchases and US$442,163.69 Triple Whale conversion value at a US$27.20 CPA; the largest campaign, ALL PRODUCTS | PMAX | USA, spent US$58,731.92 at 1.76 Google ROAS. The total spend and unlinked campaign-ID rows are blurred.",
+      "store": "Magic Bra US",
+      "source": "triple-whale",
+      "period": "This Year preset, dates not printed; 2026 taken from the matching Last 30 Days capture (Nov 23 to Dec 22)",
+      "attribution": "Google-reported ROAS next to Triple Whale ROAS",
+      "caption": "Google Ads, US store, 2026 to date: 35 campaigns at 1.85 Google-reported ROAS; ALL PRODUCTS | PMAX | USA spent US$58,731.92 at 1.76. Triple Whale attributes 9,001 purchases at a US$27.20 CPA. Total spend blurred.",
+      "short": "US, 2026 to date: 1.85 Google-reported ROAS."
+    },
+    {
+      "src": "assets/cases/google/triplewhale-magic-bra-us-google-ultimos-30-dias-2k-1200.webp",
+      "full": "assets/cases/google/triplewhale-magic-bra-us-google-ultimos-30-dias-2k.webp",
+      "w": 2560,
+      "h": 1312,
+      "alt": "Triple Whale Attribution for Magic Bra USA, Google Ads channel, Last 30 Days preset (the Channel Overlap panel prints 'Nov 23 - Dec 22'), TA + Platform Views: 17 campaigns at 1.67 Google-reported ROAS and 1.74 Triple Whale ROAS, 262 purchases and US$13,438.15 Triple Whale conversion value at a US$29.53 CPA. NEW ALL PRODUCTS | SHOPPING spent US$2,697.44 at 1.91 and MAGIC BRAND CAMPAIGN | SEARCH US$112.01 at 5.86. The total spend and one campaign-ID row are blurred.",
+      "store": "Magic Bra US",
+      "source": "triple-whale",
+      "period": "Last 30 Days preset, Nov 23 to Dec 22 as printed; 2026",
+      "attribution": "Google-reported ROAS next to Triple Whale ROAS",
+      "caption": "Google Ads, US store, last 30 days (Nov 23 to Dec 22 as printed): 17 campaigns at 1.67 Google-reported ROAS; NEW ALL PRODUCTS | SHOPPING spent US$2,697.44 at 1.91. Total spend blurred. Triple Whale Attribution.",
+      "short": "US, last 30 days: 1.67 Google-reported ROAS."
+    },
+    {
       "src": "assets/cases/thumbs/magic-p1.webp",
       "full": "assets/magic-p1.jpg",
       "w": 600,
@@ -96,6 +122,22 @@
       "period": "",
       "attribution": "",
       "caption": ""
+    }
+  ],
+  "all_label": "Products and screenshots",
+  "sections": [
+    {
+      "id": "google-ads",
+      "title": "Google Ads",
+      "lead": "1.85 ROAS reported by Google in the US, 2026 to date. Triple Whale attributes 9,001 purchases at a US$27.20 CPA.",
+      "items": [
+        {
+          "full": "assets/cases/google/triplewhale-magic-bra-us-google-esse-ano-2k.webp"
+        },
+        {
+          "full": "assets/cases/google/triplewhale-magic-bra-us-google-ultimos-30-dias-2k.webp"
+        }
+      ]
     }
   ]
 }

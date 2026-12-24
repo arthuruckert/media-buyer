@@ -44,6 +44,7 @@ Optional fields (a page without them renders exactly as before)
                          source names of its prints once under the lead
   When "sections" or "creatives" is present the full gallery stays on the page, collapsed behind an
   "All screenshots (n)" control, and every print carries its full caption for the lightbox.
+  all_label              name of that control when the gallery also holds other images (default "All screenshots")
   A brand name longer than LONG_NAME characters gets case__name--long (logo above the name on narrow phones).
 
 Template syntax (cases/_template.html)
@@ -401,7 +402,7 @@ class Build:
             'items': [self.item_ctx(n, it, cols3, evidence) for n, it in enumerate(d['items'], 1)],
             'sections': sections, 'results': bool(sections), 'creatives': creatives,
             'evidence': evidence, 'plain': not evidence,
-            'item_count': len(d['items']),
+            'item_count': len(d['items']), 'all_label': E(d.get('all_label') or 'All screenshots'),
             'prev_slug': E(prev['slug']), 'prev_brand': E(prev['brand']),
             'next_slug': E(nxt['slug']), 'next_brand': E(nxt['brand']),
         }
