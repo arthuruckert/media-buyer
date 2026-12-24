@@ -75,6 +75,97 @@
   "sources_line": "Triple Whale, Meta Ads Manager and Motion. Ads Manager and Motion amounts are in NZ$, the ad-account currency. Each store keeps its own currency.",
   "items": [
     {
+      "src": "assets/cases/thumbs/cases/365/triplewhale-astra-straps-us-365d.webp",
+      "full": "assets/cases/365/triplewhale-astra-straps-us-365d.webp",
+      "w": 1291,
+      "h": 594,
+      "alt": "Triple Whale Portfolio View, Last 365 Days: Astra Straps US with US$988,275 blended ad spend and US$2,145,169 order revenue. The other stores and metrics are blurred.",
+      "store": "Astra Straps US",
+      "source": "triple-whale",
+      "period": "Last 365 Days preset, Dec 25, 2025 to Dec 24, 2026",
+      "attribution": "Store-blended, all channels, connected ad accounts",
+      "caption": "Astra Straps US, last 365 days (Dec 25, 2025 to Dec 24, 2026): US$988,275 in ad spend and US$2,145,169 in order revenue, all channels, connected ad accounts. The other stores and metrics are blurred.",
+      "short": "US store: US$988,275 in ad spend, US$2,145,169 in revenue."
+    },
+    {
+      "src": "assets/cases/thumbs/cases/365/triplewhale-astra-straps-au-365d.webp",
+      "full": "assets/cases/365/triplewhale-astra-straps-au-365d.webp",
+      "w": 1291,
+      "h": 580,
+      "alt": "Triple Whale Portfolio View, Last 365 Days: Astra Straps AU with A$346,641 blended ad spend and A$680,252 order revenue. The other stores and metrics are blurred.",
+      "store": "Astra Straps AU",
+      "source": "triple-whale",
+      "period": "Last 365 Days preset, Dec 25, 2025 to Dec 24, 2026",
+      "attribution": "Store-blended, all channels, connected ad accounts",
+      "caption": "Astra Straps AU, last 365 days (Dec 25, 2025 to Dec 24, 2026): A$346,641 in ad spend and A$680,252 in order revenue, all channels, connected ad accounts. The other stores and metrics are blurred.",
+      "short": "AU store: A$346,641 in ad spend, A$680,252 in revenue."
+    },
+    {
+      "src": "assets/cases/thumbs/cases/365/triplewhale-astra-straps-uk-365d.webp",
+      "full": "assets/cases/365/triplewhale-astra-straps-uk-365d.webp",
+      "w": 1291,
+      "h": 594,
+      "alt": "Triple Whale Portfolio View, Last 365 Days: Astra Straps UK with £132,819 blended ad spend and £335,231 order revenue. The other stores and metrics are blurred.",
+      "store": "Astra Straps UK",
+      "source": "triple-whale",
+      "period": "Last 365 Days preset, Dec 25, 2025 to Dec 24, 2026",
+      "attribution": "Store-blended, all channels, connected ad accounts",
+      "caption": "Astra Straps UK, last 365 days (Dec 25, 2025 to Dec 24, 2026): £132,819 in ad spend and £335,231 in order revenue, all channels, connected ad accounts. The other stores and metrics are blurred.",
+      "short": "UK store: £132,819 in ad spend, £335,231 in revenue."
+    },
+    {
+      "src": "assets/cases/thumbs/cases/365/triplewhale-astra-cases-us-365d.webp",
+      "full": "assets/cases/365/triplewhale-astra-cases-us-365d.webp",
+      "w": 1291,
+      "h": 580,
+      "alt": "Triple Whale Portfolio View, Last 365 Days: Astra Cases US with US$326,762 blended ad spend and US$741,448 order revenue. The other stores and metrics are blurred.",
+      "store": "Astra Cases US",
+      "source": "triple-whale",
+      "period": "Last 365 Days preset, Dec 25, 2025 to Dec 24, 2026",
+      "attribution": "Store-blended, all channels, connected ad accounts",
+      "caption": "Astra Cases US, last 365 days (Dec 25, 2025 to Dec 24, 2026): US$326,762 in ad spend and US$741,448 in order revenue, all channels, connected ad accounts. The other stores and metrics are blurred.",
+      "short": "US store: US$326,762 in ad spend, US$741,448 in revenue."
+    },
+    {
+      "src": "assets/cases/thumbs/cases/365/triplewhale-astra-cases-au-365d.webp",
+      "full": "assets/cases/365/triplewhale-astra-cases-au-365d.webp",
+      "w": 1291,
+      "h": 429,
+      "alt": "Triple Whale Portfolio View, Last 365 Days: Astra Cases AU with US$164,994 blended ad spend and US$367,879 order revenue. The other stores and metrics are blurred.",
+      "store": "Astra Cases AU",
+      "source": "triple-whale",
+      "period": "Last 365 Days preset, Dec 25, 2025 to Dec 24, 2026",
+      "attribution": "Store-blended, all channels, connected ad accounts",
+      "caption": "Astra Cases AU, last 365 days (Dec 25, 2025 to Dec 24, 2026): US$164,994 in ad spend and US$367,879 in order revenue, all channels, connected ad accounts. The other stores and metrics are blurred.",
+      "short": "AU store: US$164,994 in ad spend, US$367,879 in revenue."
+    },
+    {
+      "src": "assets/cases/thumbs/cases/365/triplewhale-astra-cases-uk-365d.webp",
+      "full": "assets/cases/365/triplewhale-astra-cases-uk-365d.webp",
+      "w": 1291,
+      "h": 853,
+      "alt": "Triple Whale Portfolio View, Last 365 Days: Astra Cases UK with £100,539 blended ad spend and £217,762 order revenue. The other stores and metrics are blurred.",
+      "store": "Astra Cases UK",
+      "source": "triple-whale",
+      "period": "Last 365 Days preset, Dec 25, 2025 to Dec 24, 2026",
+      "attribution": "Store-blended, all channels, connected ad accounts",
+      "caption": "Astra Cases UK, last 365 days (Dec 25, 2025 to Dec 24, 2026): £100,539 in ad spend and £217,762 in order revenue, all channels, connected ad accounts. The other stores and metrics are blurred.",
+      "short": "UK store: £100,539 in ad spend, £217,762 in revenue."
+    },
+    {
+      "src": "assets/cases/thumbs/cases/365/triplewhale-astra-cases-nz-365d.webp",
+      "full": "assets/cases/365/triplewhale-astra-cases-nz-365d.webp",
+      "w": 1291,
+      "h": 504,
+      "alt": "Triple Whale Portfolio View, Last 365 Days: Astra Cases NZ with NZ$147,718 blended ad spend and NZ$335,426 order revenue. The other stores and metrics are blurred.",
+      "store": "Astra Cases NZ",
+      "source": "triple-whale",
+      "period": "Last 365 Days preset, Dec 25, 2025 to Dec 24, 2026",
+      "attribution": "Store-blended, all channels, connected ad accounts",
+      "caption": "Astra Cases NZ, last 365 days (Dec 25, 2025 to Dec 24, 2026): NZ$147,718 in ad spend and NZ$335,426 in order revenue, all channels, connected ad accounts. The other stores and metrics are blurred.",
+      "short": "NZ store: NZ$147,718 in ad spend, NZ$335,426 in revenue."
+    },
+    {
       "src": "assets/cases/astra/triplewhale-astra-straps-us-summary-esse-ano-2k-1200.webp",
       "full": "assets/cases/astra/triplewhale-astra-straps-us-summary-esse-ano-2k.webp",
       "w": 2560,
@@ -865,6 +956,26 @@
   ],
   "sections": [
     {
+      "id": "last-365-days",
+      "title": "Ad spend and revenue, last 365 days",
+      "lead": "What each Astra Straps store put into ads and sold, all channels, in its own currency. Triple Whale, connected ad accounts.",
+      "switch": "Store",
+      "items": [
+        {
+          "full": "assets/cases/365/triplewhale-astra-straps-us-365d.webp",
+          "tab": "US"
+        },
+        {
+          "full": "assets/cases/365/triplewhale-astra-straps-au-365d.webp",
+          "tab": "AU"
+        },
+        {
+          "full": "assets/cases/365/triplewhale-astra-straps-uk-365d.webp",
+          "tab": "UK"
+        }
+      ]
+    },
+    {
       "id": "meta-2026",
       "title": "Meta",
       "lead": "2026 to date, CPA is US$20.01 in the US, A$26.67 in AU and £9.81 in the UK. In the last 30 days, with Black Friday and Cyber Monday inside, ROAS was 2.40, 3.97 and 2.99.",
@@ -958,22 +1069,26 @@
       ]
     },
     {
-      "id": "store-totals",
-      "title": "Store totals, all channels",
-      "lead": "2026 to date, each store in its own currency. Prints show sales, plus ad spend for the US store. Other metrics are blurred.",
+      "id": "astra-cases-365-days",
+      "title": "Astra Cases, last 365 days",
+      "lead": "The phone case stores over the same 365 days. Triple Whale, all channels, connected ad accounts.",
       "switch": "Store",
       "items": [
         {
-          "full": "assets/cases/astra/triplewhale-astra-straps-us-summary-esse-ano-2k.webp",
+          "full": "assets/cases/365/triplewhale-astra-cases-us-365d.webp",
           "tab": "US"
         },
         {
-          "full": "assets/cases/astra/triplewhale-astra-straps-au-summary-esse-ano-2k.webp",
+          "full": "assets/cases/365/triplewhale-astra-cases-au-365d.webp",
           "tab": "AU"
         },
         {
-          "full": "assets/cases/astra/triplewhale-astra-straps-uk-summary-esse-ano-2k.webp",
+          "full": "assets/cases/365/triplewhale-astra-cases-uk-365d.webp",
           "tab": "UK"
+        },
+        {
+          "full": "assets/cases/365/triplewhale-astra-cases-nz-365d.webp",
+          "tab": "NZ"
         }
       ]
     }
