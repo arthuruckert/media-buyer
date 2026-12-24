@@ -41,17 +41,17 @@
     {
       "label": "Meta purchases, US",
       "value": "7,436",
-      "sub": "2026 to date · Triple Whale TA + PV"
+      "sub": "main ad account · 2026 to date · Triple Whale"
     },
     {
       "label": "Meta spend, US",
-      "value": "US$148.8K",
-      "sub": "2026 to date · Triple Whale"
+      "value": "US$258.5K",
+      "sub": "all ad accounts · 2026 to date"
     },
     {
       "label": "Meta CPA, US",
       "value": "US$20.01",
-      "sub": "2026 to date · Triple Whale TA + PV"
+      "sub": "main ad account · 2026 to date · Triple Whale"
     },
     {
       "label": "Total sales, US",
@@ -116,12 +116,12 @@
     {
       "src": "assets/cases/thumbs/cases/astra/triplewhale-astra-straps-us-meta-esse-ano-2k.webp",
       "full": "assets/cases/astra/triplewhale-astra-straps-us-meta-esse-ano-2k.webp",
-      "alt": "Triple Whale Attribution, Meta row, Astra Straps US, 2026 to date: US$148,810.03 spend, 7,436 purchases, 2.17 ROAS (Meta-reported 2.11), US$20.01 CPA.",
+      "alt": "Triple Whale Attribution, Meta row, Astra Straps US, main ad account, 2026 to date: US$148,810.03 spend, 7,436 purchases, 2.17 ROAS (Meta-reported 2.11), US$20.01 CPA.",
       "store": "Astra Straps US",
       "source": "triple-whale",
       "period": "This Year preset, dates not printed; 2026 taken from the matching Meta Ads Manager capture (This Year)",
       "attribution": "Triple Attribution + Platform Views",
-      "caption": "Meta, US store, 2026 to date: US$148,810.03 spend, 7,436 purchases, 2.17 ROAS (Meta-reported 2.11), US$20.01 CPA. Triple Whale Attribution, TA + PV. Excerpt of the channel table: column heads and the Meta row.",
+      "caption": "Meta, US store, main ad account, 2026 to date: US$148,810.03 spend, 7,436 purchases, 2.17 ROAS (Meta-reported 2.11), US$20.01 CPA. Triple Whale Attribution, TA + PV. Excerpt of the channel table: column heads and the Meta row.",
       "short": "US, 2026 to date: 7,436 purchases, 2.17 ROAS, US$20.01 CPA.",
       "w": 914,
       "h": 214
