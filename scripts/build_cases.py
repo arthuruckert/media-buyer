@@ -29,6 +29,9 @@ Optional fields (a page without them renders exactly as before)
   items[].window         short time-window label (for example "Last 365 days") shown above the caption in the
                          creatives grid; without it the card has no label
   sections[].stack       true: prints one under the other beside the text (wide, low table excerpts)
+  sections[].wide        true: prints take the whole column, under the text, and large screens get the original
+                         file (whole-screen prints, so the date in the menu bar can be read)
+  items[].figures        [{"label", "value"}, ...] shown large above the print where it is featured in a section
   items[].crop           the part of the print shown in the creatives grid: {"box": [x, y, w, h]} in pixels of
                          items[].full, plus "pad": "#rrggbb" to centre the box on a square of that colour.
                          Saved once as thumbs/<...>/<name>-crop-<x>-<y>-<w>-<h>[-<pad>].webp; the lightbox and
@@ -249,7 +252,7 @@ class Build:
         """data-caption for the lightbox (full caption); only on pages that use sections."""
         return ' data-caption="%s"' % E(it['caption']) if rich and it.get('caption') else ''
 
-    def shot_ctx(self, it, mode, share=1.0):
+    def shot_ctx(self, it, mode, share=1.0, wide=False):
         """One featured print in a section ('row' / 'split'), in the compact creatives grid ('grid'), or alone
         in a creatives panel ('grid-one', shown whole). share: its part of the row width (rows fill the column)."""
         img, iw, ih, srcset, lb_attr = it['src'], it['w'], it['h'], '', ''
@@ -263,8 +266,9 @@ class Build:
             if sm:
                 sizes = SIZES_EV[mode] if mode != 'row' else '(min-width: 1480px) %dpx, (min-width: 768px) %dvw, 92vw' % (
                     round(1360 * share), max(1, round(92 * share)))
-                srcset = ' srcset="../%s %dw, ../%s %dw" sizes="%s"' % (
-                    E(sm), SMALL_W, E(it['src']), min(it['w'], MAX_W), sizes)
+                big = ', ../%s %dw' % (E(it['full']), it['w']) if wide and it['w'] > MAX_W else ''
+                srcset = ' srcset="../%s %dw, ../%s %dw%s" sizes="%s"' % (
+                    E(sm), SMALL_W, E(it['src']), min(it['w'], MAX_W), big, sizes)
         grid = mode.startswith('grid')
         return {
             'full': E(it['full']), 'thumb': E(img), 'srcset_attr': srcset,
@@ -278,7 +282,9 @@ class Build:
             'short': E(it.get('short') or it.get('caption') or it['alt']),
             'ar': '%.4f' % (it['w'] / it['h']),
             'shot_cls': (' ev__shot--tall' if not grid and it['h'] > it['w'] * TALL_EV else '') +
-                        (' ev__shot--crop' if cut else ''),
+                        (' ev__shot--crop' if cut else '') + (' ev__shot--wide' if wide else ''),
+            'figures': [] if grid else [{'f_label': E(f['label']), 'f_value': E(f['value'])}
+                                        for f in it.get('figures') or []],
         }
 
     def section_ctx(self, d, sec, num, by_full, compact):
@@ -300,7 +306,8 @@ class Build:
             raise SystemExit('%s: section %r mixes items with and without "tab"' % (d['slug'], sid))
         groups = [(t, [it for it, tt in refs if tt == t]) for t in tabs] or [('', [it for it, _ in refs])]
         most = max(len(g) for _, g in groups)
-        mode = 'grid' if compact else ('split' if most == 1 or sec.get('stack') else 'row')
+        wide = bool(sec.get('wide')) and not compact
+        mode = 'grid' if compact else ('split' if (most == 1 or sec.get('stack')) and not wide else 'row')
         prefix = 'ev-' + sid
         panels = []
         for i, (label, group) in enumerate(groups):
@@ -312,7 +319,8 @@ class Build:
             shot_mode = 'grid-one' if compact and n == 1 else mode
             panels.append({
                 'pid': pid, 'plabel': E(label), 'on_cls': ' is-on' if i == 0 else '',
-                'shots': [self.shot_ctx(it, shot_mode, (it['w'] / it['h']) / sum(g['w'] / g['h'] for g in group))
+                'shots': [self.shot_ctx(it, shot_mode, (it['w'] / it['h']) / sum(g['w'] / g['h'] for g in group),
+                                        wide)
                           for it in group], 'list_cls': list_cls,
             })
         sources = []

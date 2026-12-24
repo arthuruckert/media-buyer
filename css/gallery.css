@@ -233,7 +233,7 @@
 .lb__next { right: var(--gutter); }
 @media (max-width: 767px) {
   .lb__text { padding-inline: 52px; }
-  .lb__img { max-height: calc(100svh - 14rem); }
+  .lb__img { max-height: calc(100svh - 14rem); border-radius: 2px; }   /* a larger corner cuts the clock of a whole-screen print */
 }
 
 /* tablets and up: arrows at the sides, centred on the image */

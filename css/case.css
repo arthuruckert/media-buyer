@@ -367,6 +367,21 @@
 /* wide, low prints (table excerpts) one under the other */
 .ev__row.ev__row--stack { flex-direction: column; align-items: stretch; }
 .ev__row.ev__row--stack > .ev__shot { flex: none; width: 100%; }
+/* whole-screen prints: the full column, so the date in the menu bar (top right) can be read.
+   Small corners and the expand badge at the bottom keep that corner clear */
+.ev__shot--wide .shot__link { border-radius: 4px; }
+.ev__shot--wide .shot__link::after { top: auto; bottom: 10px; }
+@media (min-width: 768px) { .ev__shot--wide .shot__link { border-radius: var(--r-sm); } }
+/* the figures the print proves, large above it: ad spend, then revenue in the accent colour */
+.ev__figs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); margin: 0 0 var(--s-4); }
+.ev__fig { display: grid; align-content: start; gap: var(--s-1); min-width: 0; }
+.ev__fig dt { font: 700 var(--fs-label)/1.3 var(--f-mono); letter-spacing: var(--tr-label); text-transform: uppercase; color: var(--muted); }
+.ev__fig dd { margin: 0; font: 800 min(5.95vw, 1.45rem)/1.05 var(--f-display); letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.ev__fig:nth-child(even) dd { color: var(--accent); }
+@media (min-width: 768px) {
+  .ev__figs { display: flex; flex-wrap: wrap; gap: var(--s-4) var(--s-7); margin-bottom: var(--s-5); }
+  .ev__fig dd { font-size: clamp(1.45rem, 3.4vw, 3rem); }
+}
 .ev__cap { margin: var(--s-3) 0 0; max-width: 62ch; color: var(--muted); font-size: var(--fs-sm); line-height: 1.5; }
 .ev__src {
   margin-right: .4em;

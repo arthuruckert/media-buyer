@@ -63,17 +63,27 @@
   "sources_line": "Triple Whale summary (screenshots, plus API figures pulled Dec 22, 2026) · Triple Whale Creative Analysis (Meta, TA + PV, USD) · Triple Whale Attribution (Meta campaigns, TA + PV, USD)",
   "items": [
     {
-      "src": "assets/cases/thumbs/cases/365/triplewhale-trestique-365d.webp",
-      "full": "assets/cases/365/triplewhale-trestique-365d.webp",
-      "w": 1291,
-      "h": 838,
-      "alt": "Triple Whale Portfolio View, Last 365 Days: Trestique with US$838,935 blended ad spend and US$1,586,401 order revenue. The other stores and metrics are blurred.",
+      "src": "assets/cases/thumbs/cases/365/triplewhale-trestique-365d-dec24.webp",
+      "full": "assets/cases/365/triplewhale-trestique-365d-dec24.webp",
+      "w": 2000,
+      "h": 930,
+      "alt": "Triple Whale Portfolio View under the Mac menu bar, Thu 24 Dec 2026, Last 365 Days: Trestique with US$838,935 blended ad spend and US$1,586,401 order revenue. The other stores and metrics are blurred.",
       "store": "Trestique",
       "source": "triple-whale",
       "period": "Last 365 Days preset, Dec 25, 2025 to Dec 24, 2026",
       "attribution": "Store-blended, all channels, connected ad accounts",
-      "caption": "Trestique, last 365 days (Dec 25, 2025 to Dec 24, 2026): US$838,935 in ad spend and US$1,586,401 in order revenue, all channels, connected ad accounts. The other stores and metrics are blurred.",
-      "short": "Last 365 days: US$838,935 in ad spend, US$1,586,401 in revenue."
+      "caption": "Trestique, last 365 days (Dec 25, 2025 to Dec 24, 2026): US$838,935 in ad spend and US$1,586,401 in order revenue, all channels, connected ad accounts. Screenshot of Dec 24, 2026. The other stores and metrics are blurred.",
+      "short": "Dec 25, 2025 to Dec 24, 2026, all channels.",
+      "figures": [
+        {
+          "label": "Ad spend",
+          "value": "US$838,935"
+        },
+        {
+          "label": "Revenue",
+          "value": "US$1,586,401"
+        }
+      ]
     },
     {
       "src": "assets/cases/astra/triplewhale-trestique-criativos-ultimo-ano-2k-1200.webp",
@@ -546,8 +556,9 @@
       "title": "Ad spend and revenue, last 365 days",
       "lead": "What the store put into ads and sold in the 365 days to Dec 24, 2026, all channels. Triple Whale, connected ad accounts.",
       "items": [
-        "assets/cases/365/triplewhale-trestique-365d.webp"
-      ]
+        "assets/cases/365/triplewhale-trestique-365d-dec24.webp"
+      ],
+      "wide": true
     },
     {
       "id": "store-totals",

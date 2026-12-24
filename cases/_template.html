@@ -16,8 +16,8 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,800;1,300&family=Outfit:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap">
   <link rel="stylesheet" href="../vendor/lenis/lenis.css">
   <link rel="stylesheet" href="../css/site.css?v=4db89adf">
-  <link rel="stylesheet" href="../css/gallery.css?v=c7927c8c">
-  <link rel="stylesheet" href="../css/case.css?v=f0ffb53f">
+  <link rel="stylesheet" href="../css/gallery.css?v=ddaf991c">
+  <link rel="stylesheet" href="../css/case.css?v=d0ba6451">
   <script type="module" src="../js/site.js?v=dac40e05"></script>
   <script type="module" src="../js/gallery.js?v=a120a821"></script>
 <!--if:evidence-->  <script type="module" src="../js/case.js?v=24915bcc"></script>
@@ -147,7 +147,10 @@
           <div class="ev__panel{{on_cls}}" id="{{pid}}"><!--if:plabel-->
             <p class="ev__plabel">{{plabel}}</p><!--/if:plabel-->
             <ul class="{{list_cls}}"><!--each:shots-->
-              <li class="shot ev__shot{{shot_cls}}" style="--ar: {{ar}}" data-shot data-source="{{source}}" data-store="{{store}}" data-period="{{period}}" data-attribution="{{attribution}}"{{caption_attr}}{{lb_attr}}>
+              <li class="shot ev__shot{{shot_cls}}" style="--ar: {{ar}}" data-shot data-source="{{source}}" data-store="{{store}}" data-period="{{period}}" data-attribution="{{attribution}}"{{caption_attr}}{{lb_attr}}><!--if:figures-->
+                <dl class="ev__figs"><!--each:figures-->
+                  <div class="ev__fig"><dt>{{f_label}}</dt><dd>{{f_value}}</dd></div><!--/each:figures-->
+                </dl><!--/if:figures-->
                 <a class="shot__link" href="../{{full}}"><img src="../{{thumb}}"{{srcset_attr}} width="{{w}}" height="{{h}}" loading="lazy" decoding="async" alt="{{alt}}"></a>
                 <p class="ev__cap"><!--if:kicker--><span class="ev__src">{{kicker}}</span> <!--/if:kicker-->{{short}}</p>
               </li><!--/each:shots-->
