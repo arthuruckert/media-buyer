@@ -30,15 +30,23 @@
   "metrics": [
     {
       "label": "Revenue · +320%",
-      "value": "£67.4K"
+      "value": "£67.4K",
+      "sub": "Triple Whale"
     },
     {
       "label": "Ad spend",
-      "value": "+243%"
+      "value": "+243%",
+      "sub": "Triple Whale"
     },
     {
       "label": "ROAS",
-      "value": "2.23x"
+      "value": "2.23x",
+      "sub": "Triple Whale"
+    },
+    {
+      "label": "Meta spend",
+      "value": "US$59.9K",
+      "sub": "US + UK · all ad accounts · 2026"
     }
   ],
   "cover": {
@@ -50,7 +58,7 @@
     "thumb": "assets/cases/thumbs/magic-cover.webp"
   },
   "shots_title": "Products",
-  "sources_line": "Figures above: Triple Whale",
+  "sources_line": "Revenue, ad spend growth and ROAS: Triple Whale",
   "gallery_cols": 3,
   "items": [
     {
