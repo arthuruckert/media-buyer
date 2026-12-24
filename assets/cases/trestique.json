@@ -19,7 +19,7 @@
   ],
   "facts": {
     "role": "",
-    "period": "Nov 23, 2025 to Dec 21, 2026",
+    "period": "Nov 23, 2025 to Dec 24, 2026",
     "markets": "USA"
   },
   "headline_html": "<em>$1.60M in sales</em> in the 365 days to Nov 22, 2026, +87%.<br>2026 to Dec 21: $1.48M, +61% year on year.",
@@ -483,7 +483,7 @@
       "attribution": "",
       "caption": "Store totals · Last 365 Days, Nov 23, 2025 to Nov 22, 2026 (dates not printed on the screenshot, taken from its capture date; a Triple Whale re-pull of those dates on Dec 22, 2026 matched the main tiles within about $430) · Total Sales $1,595,840 · Other metrics blurred · USD, Triple Whale",
       "wide": true,
-      "short": "Last 365 days: $1,595,840 in sales."
+      "short": "365 days to Nov 22, 2026: $1,595,840 in sales."
     },
     {
       "src": "assets/cases/thumbs/trestique-summary-nov9.webp",
