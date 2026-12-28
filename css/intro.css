@@ -1,0 +1,75 @@
+/* Pre-sell page (/intro/): the film, one button, four cases. Tokens and shared parts come from site.css. */
+.intro { display: flex; flex-direction: column; min-height: 100svh; }
+.intro main { flex: 1; }
+.intro__bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem var(--gutter) .6rem; }
+
+/* ---------- The film ---------- */
+.pitch { padding: clamp(.75rem, 2.2svh, 1.75rem) var(--gutter) clamp(2.5rem, 6vw, 4rem); text-align: center; }
+.pitch__title {
+  font: 800 clamp(1.7rem, 4.6vw, 2.7rem)/1.02 var(--f-display); text-transform: uppercase; letter-spacing: var(--tr-display);
+  text-wrap: balance; margin-bottom: clamp(1rem, 2.6svh, 1.75rem);
+}
+@media (max-width: 999px) { .pitch__title .t-accent { display: block; } }
+@media (min-width: 1000px) { .pitch__title { font-size: clamp(2rem, 3.05vw, 3.1rem); } }
+.player {
+  position: relative; container-type: inline-size; aspect-ratio: 16 / 9; margin-inline: auto; overflow: hidden;
+  width: min(100%, 1180px, max(300px, calc((100svh - 272px) * 16 / 9)));
+  background: #0b2a55 url("../assets/intro/cover.webp") center / cover; border-radius: var(--r-img);
+  box-shadow: 0 0 0 1px var(--line), 0 30px 90px -20px color-mix(in srgb, var(--accent) 28%, transparent);
+}
+.player video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.player__cover { cursor: pointer; }
+.js .player__film { opacity: 0; pointer-events: none; transition: opacity var(--dur-1); }
+.js .player.is-on .player__film { opacity: 1; pointer-events: auto; }
+.no-js .player__cover, .no-js .player__play { display: none; }
+
+/* Sits in the empty floor under the role line of the cover, where he points */
+.player__play {
+  position: absolute; left: 39.1%; top: 68.5%; display: inline-flex; align-items: center; gap: .55em; min-height: 46px; padding: 0 1.35em 0 1.05em;
+  border: 0; border-radius: var(--r-pill); background: var(--accent); color: var(--accent-ink); cursor: pointer;
+  font: 600 clamp(.95rem, 2.15cqw, 1.5rem)/1 var(--f-body); height: clamp(46px, 5.6cqw, 66px); white-space: nowrap;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .35); transition: background var(--dur-1), transform var(--dur-2) var(--ease-out);
+}
+.player__play svg { width: 1.15em; height: 1.15em; }
+.player__play::before { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: 0 0 0 0 var(--accent); animation: ring 2.4s var(--ease-out) infinite; }
+@keyframes ring { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 55%, transparent); } 70%, 100% { box-shadow: 0 0 0 18px transparent; } }
+.player__play:hover, .player__cover:hover ~ .player__play { background: #fff; }
+.player.is-loading .player__play { pointer-events: none; }
+.player.is-loading .player__play svg { animation: wait .8s linear infinite; }
+.player.is-loading .player__play::before { animation: none; }
+@keyframes wait { 50% { opacity: .2; } }
+.player.is-on .player__play { display: none; }
+/* The real link behind the button drawn in the last scene of the film */
+.player__cta { position: absolute; left: 38%; top: 44.8%; width: 58.6%; height: 20.8%; border-radius: 2.2cqw; }
+.player__cta:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+.pitch__cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem 1.75rem; margin-top: clamp(1.1rem, 2.8svh, 1.75rem); }
+/* white while the film is the thing to click; it lights up together with the button drawn in the last scene */
+.btn-bubble--go { min-height: 56px; padding: .9rem 1.9rem; font-size: 1.15rem; border-radius: 28px; }
+.btn-bubble--go.is-hot { background: var(--accent); color: var(--accent-ink); animation: ring 2.4s var(--ease-out) infinite; }
+.btn-bubble--go.is-hot:hover { background: #fff; color: var(--bubble-ink); }
+.btn-bubble--go > span { transition: transform var(--dur-2) var(--ease-out); }
+.btn-bubble--go:hover > span { transform: translateX(4px); }
+
+/* ---------- The four cases ---------- */
+.picks { width: min(100% - 2 * var(--gutter), 1180px); margin-inline: auto; padding-bottom: clamp(2.5rem, 6vw, 4.5rem); }
+.picks__title { font: 500 clamp(1.35rem, 2.2vw, 1.9rem)/1.1 var(--f-display); letter-spacing: -.02em; margin-bottom: 1.25rem; text-align: center; }
+.picks__list { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(.9rem, 1.6vw, 1.4rem); }
+.pick a { display: flex; flex-direction: column; height: 100%; text-decoration: none; border-radius: var(--r-img); }
+.pick img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--r-img); box-shadow: 0 0 0 1px var(--line); transition: transform var(--dur-3) var(--ease-out), box-shadow var(--dur-2); }
+.pick__brand { margin-top: .85rem; font: 600 1.05rem/1.25 var(--f-body); }
+.pick__brand::after { content: " \2192"; color: var(--accent); }
+.pick__fact { margin-top: .25rem; color: var(--muted); font-size: .95rem; line-height: 1.45; text-wrap: balance; }
+.pick a:hover img, .pick a:focus-visible img { transform: translateY(-4px); }
+.pick a:hover img, .pick.is-now img { box-shadow: 0 0 0 2px var(--accent), 0 14px 40px -12px color-mix(in srgb, var(--accent) 45%, transparent); }
+.pitch__cta--end { margin-top: clamp(2rem, 4vw, 3rem); }
+
+.intro__foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 2rem; padding: 1.25rem var(--gutter) 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .8125rem; line-height: 1.5; }
+
+@media (max-width: 860px) { .picks__list { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) {
+  .player { width: auto; margin-inline: calc(var(--gutter) * -1); border-radius: 0; }
+  .player__play { top: 65%; height: 46px; font-size: 1rem; }
+}
+@media (max-height: 520px) and (orientation: landscape) { .player { width: min(100%, calc((100svh - 24px) * 16 / 9)); } }
+@media (prefers-reduced-motion: reduce) { .btn-bubble--go.is-hot, .player__play::before, .player.is-loading .player__play svg { animation: none; } .pick img, .btn-bubble--go > span { transition: none; } }

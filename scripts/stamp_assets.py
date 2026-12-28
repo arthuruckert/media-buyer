@@ -17,6 +17,6 @@ def stamp(path, pattern, base):
 for js in sorted((ROOT / 'js').glob('*.js')):  # first the dynamic imports: they change the hash of the file that holds them
     stamp(js, r"""(import\(\s*['"])(\./[\w-]+\.js)(\?v=\w+)?(['"])""", js.parent)
 LINK = r"""((?:href|src)=")((?:\.\./)?(?:css|js)/[\w-]+\.(?:css|js))(\?v=\w+)?(")"""
-stamp(ROOT / 'index.html', LINK, ROOT); stamp(ROOT / 'cases/_template.html', LINK, ROOT / 'cases')
+stamp(ROOT / 'index.html', LINK, ROOT); stamp(ROOT / 'cases/_template.html', LINK, ROOT / 'cases'); stamp(ROOT / 'intro/index.html', LINK, ROOT / 'intro')
 print('files out of date:' if check else 'files stamped:', stale)
 sys.exit(1 if check and stale else 0)
